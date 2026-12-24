@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:08:00.671Z",
+  "updatedAt": "2026-12-24T02:32:39.246Z",
   "watchlist": [
     "005930.KS",
     "AAPL",
@@ -21,7 +21,7 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "TypeError: fetch failed"
+      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=005930.KS&f=sd2t2ohlcvn&h&e=csv"
     },
     {
       "name": "AAPL",
@@ -35,7 +35,7 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "TypeError: fetch failed"
+      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=AAPL&f=sd2t2ohlcvn&h&e=csv"
     },
     {
       "name": "GOOGL",
@@ -49,7 +49,7 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "TypeError: fetch failed"
+      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=GOOGL&f=sd2t2ohlcvn&h&e=csv"
     },
     {
       "name": "MSFT",
@@ -63,7 +63,7 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "TypeError: fetch failed"
+      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=MSFT&f=sd2t2ohlcvn&h&e=csv"
     },
     {
       "name": "NVDA",
@@ -77,7 +77,7 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "TypeError: fetch failed"
+      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=NVDA&f=sd2t2ohlcvn&h&e=csv"
     },
     {
       "name": "TSLA",
@@ -91,7 +91,7 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "TypeError: fetch failed"
+      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=TSLA&f=sd2t2ohlcvn&h&e=csv"
     }
   ],
   "news": [
@@ -99,10 +99,40 @@
       "query": "미국 증시",
       "items": [
         {
+          "headline": "[미국증시] 버리 브로드컴 샀다…거스트너는 엔비디아 재매수",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrdDVoSHNnSGUyYTluTVdLRzNwLVJHZ19BS2tBQmtCQmJ4NE5IRmdVT3JMNXo1cGdZVkVDRlYteXhUYXRtZVRTSVdYT0ItaU42YUZYWTdUVGdHTDZKTUxMYXlGck9ZbW1m?oc=5",
+          "pubDate": "Thu, 24 Dec 2026 01:15:17 GMT"
+        },
+        {
+          "headline": "국내 증시, 간밤 미국 증시 반등에 주도주 바뀌나 '로봇주 등 강세'",
+          "source": "베이비타임즈",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SOGlubFJ3NGlpNHp1ZFhvQVhOaUFsckZlUFlzQlhaY3JLTVpZNjUtRVdxWE9NdGM3Rk8zbWlDcFBHYTJsTTVGdFN4eDEzNFhoX0VONGpnM3VTd3UxM0JzbHlnRUg2bDNGYUt5Sw?oc=5",
+          "pubDate": "Thu, 24 Dec 2026 00:13:32 GMT"
+        },
+        {
+          "headline": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40N2thQ0k3T1FlMWNHMVZHbFlVMHB1T0ZvaFJYdW1RTnlkbUtwR1Nzb3lzVGF0YTBOWUFHTG1MZ1E3dTE0Ui15NFo4U3JUM2FrcFpmYnQ5d3J2SjjSAWBBVV95cUxNMHo1V2xYWHY3Y2w2czJMaEVPRDEzR2VrNE5MalFZRnJ5NkhzMUt0OWIzc0tSOXpsd0g3Vkh3Y29BNGtFU25rbmpzcXpZZzhEWGkwRjZyMnliOUo0Tzd2NHc?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 22:25:24 GMT"
+        },
+        {
+          "headline": "미국 증시 다우 5만선 회복, 근원 PCE 물가 3.4% 3년 최고에도 나스닥 1.14% 상승",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wMXBVOTJiUS1Ub3RiYmRrNUVqWE9qaWRKNjhMNjNuQkZxOWZURW9JM085NVdqV1ZXVWxWcUZBUGN3OVBQVm9jak0yZEhUSXJOcXJ1NlhUb1NIUTVId1ktVVV4UVZ6cjQ?oc=5",
+          "pubDate": "Thu, 24 Dec 2026 01:59:05 GMT"
+        },
+        {
           "headline": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복",
           "source": "뉴스토마토",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5",
           "pubDate": "Wed, 23 Dec 2026 00:52:09 GMT"
+        },
+        {
+          "headline": "美中 무역휴전 연장...미국증시 '상승', 나스닥 & AI칩주 '껑충'",
+          "source": "초이스경제",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xQ3FqWVd6b21RN2dQNWp2Z1dWSUpEOGxnSWY2TDk0OVh6VFBPNWFWVldIMVpMeUJYNFZNMWQ0dHplR2VGa3V3a2JIX1QxRU9RRGt0V000ci1IbU0xdjlQTVZhMklIcmYyNDlsbTJlaXXSAXNBVV95cUxNVUNSeVZfRmxjNW41aDYyY2xlYWN0QUxyaGx0bzVzRFIzSTJsb3Q4d19xZ1JhcDRma2lJel9oVU85OUxVUVd6dVVQbVNySUVFUDNkR3VuUjFRWmE3eXVaZnNCZmhiVy1rb2RFS0hjSGlnaFE0?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 23:02:26 GMT"
         },
         {
           "headline": "[뉴욕증시] 트럼프 '반도체 규제' 제동에 랠리 재개…3대 지수↑",
@@ -115,36 +145,6 @@
           "source": "네이버페이 머니스토리",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DUU9jRUZoSGI0eWNaOTdmZUltRUpwX0NKOHpQay14UjYxbmJ5OVVZR0Jad0thdnBpOFQ2TERvVFB3b2dBekItdHJRZmQ3MXEwc1V4QkpWZ3RjUQ?oc=5",
           "pubDate": "Wed, 23 Dec 2026 11:43:18 GMT"
-        },
-        {
-          "headline": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 07:44:06 GMT"
-        },
-        {
-          "headline": "증시 약세에 美 지수 상품·‘파킹형 ETF’에 돈 몰려",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGduMUQtYzM0Ry1HWWpwVDJSS0NQdWFUakhic3doc3FNOWN0ekRCT3dxZ2lYbEQyUnBJeHE1Rm05RzZ5Znh4QWI4RF9vR01HNmsybVFHLUlua2czVGFfZkVmSGwtYXpmSWdoNVRrakhfeFpIakVSNUxkSTRSSVROT0JnUzdvRHZt0gGcAUFVX3lxTE40VTc0OFNsX09ydjdsU3Y5am9ydGNZZ21fcE42b0RPd3ItZ0lSMFV5NHF1Zy0zUGZCZHF3ZTNTT0U2Z2wtZmpxNXczVGtFTlJ2YVNHWmRqc00wSE1xZzRJYzJVVjZycW5ySHhpTkEwUndQWGdFaFM2a1VxUWlGWW5ZaTFwWDFjNHhkalZJZjQzVkJyOTR5eTZEbVNwVg?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 15:35:00 GMT"
-        },
-        {
-          "headline": "미국 증시 거래대금 상위권 휩쓴 AI…반도체·전력주 동반 부각",
-          "source": "핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91d0hGUFhUa1BYWW1SMkF1a3ZzWFcxYkowSjE1bzZ4VG5tcEl5ejNIVE81U2Z0UHRCYWc2ZWlETmJVNkw0YVRUX2duNlhhT3dial9HUVlGNFFoY0JMTXc5SGMtanBBdk55U3NvSmd1WlZlbDTSAXdBVV95cUxOc2FlNEhrYXN5c3lXNDdNbk5hb3pGU1lqblMyNXlJaEpLQUZYZ2Z4dmtlVW9TUlNlZzd1ZWxLVUdxWVZfbXN5N2lxcHdnWUktcGtkdTJuTUJ0RWVJYWdYUFEzbkh2ZVR3bGdNLVN4OU5reGlDN3I4Yw?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 20:05:29 GMT"
-        },
-        {
-          "headline": "미국 증시 강세에도 하락 출발…5,100대서 등락",
-          "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGWVhCdW5UWnBrZlNldC1pdXhVYUVDaVlCUkJHXzE0SXZUNWxoRlNtVXJOeEM5WHp2SXJJTEdpRmhtOTJVbkdRdnBhb2FiaC1vaVYyUDJjckRVWkQyWk1oaXJnb0pDcTg?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 04:03:00 GMT"
-        },
-        {
-          "headline": "韓, 5년간 미국주식 284조원 쓸어담아…조세피난처 빼면 세계1위",
-          "source": "매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93b2w3OGtsSW1KeXNGUE5iaDYzSTZqZGhubkNZX1ZjS1pmMEdjNXE4aU5sUEQxaEoxOHNuOU1yNEpoMm1pQXdwLUtFUUQ0elNmbHc?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 08:39:44 GMT"
         }
       ]
     },
@@ -152,28 +152,22 @@
       "query": "나스닥",
       "items": [
         {
-          "headline": "뉴욕증시, 반도체통제법·엔비디아 강등에 하락…나스닥 1.1%↓(종합)",
+          "headline": "뉴욕증시, 기술주 강세에 하루 만에 반등…나스닥 1.1%↑",
           "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoZ2pwVTh5MHVVZGF1dVJpWUtWd09XcFYxV1Z0WkVLN0J6cExqdkJzVW1ra1VQSFV3YTVtdkxuOTVGZjhVc0dFSXAzZlNEUkRqSVp3TDlIWVlUa2vSAWBBVV95cUxQMGdvY09IVkFKdkhMMlZQTlktNFpyVHc3M0ZVbTY2alB6YXpwc1d5aDNIcWFaRkRZQUJNaTRBMFVMa2tCNHBwbHhuRHhONldKUzVzR0x3cXl1TVJweHJKcl8?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 22:10:07 GMT"
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13cWd6VDJEcjlqYXpFSTQtM0JuTnZuQk1SQUMtcHpVTFZybWxmeUl0R3haM0hUUWY1Z3J5UUJZZWljLWN1OXNfVjRhMmg3OWFXSzlwS0RxNWhEZXfSAWBBVV95cUxNS0JfQk9BN3E1U1pna1VMRjJoR1hBdGNDMWZyOHRUTGh1bDR2M1Rsb3dZWU9QcTk4blFnLWVPeGFBdFRBSmJQY0U0Tm5GUU4tMW5FU1RZM05oYW1RMFA0VzA?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 21:14:09 GMT"
         },
         {
-          "headline": "뉴욕증시, 반도체 통제법·엔비디아 강등에 약세 마감⋯나스닥 1%↓[종합]",
-          "source": "이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zdkhENUQzWmhESjh0OVd4Smp0WmVya0V3a0R1MzU3ekY1R2FYeGpVOVlieVN6UHVfNHdIWktXYWdpRWFKUHhQZ1UyWEotY1BpWW1SbA?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 22:25:00 GMT"
+          "headline": "'나스닥 ETF' 美에 역수출한 타임폴리오…\"제일 큰 판에서 붙어볼 것\"",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oaEhfRHRKTUtsSlRXZy1TdHJ5QTk4akxGdXdJVkhrbm8yRVhrblBnUGZSMEZMR2N3ZjVmbUl4SmVBM0ZwbUwyOTVUdHFlNE9vRDJleDFqOVhQQQ?oc=5",
+          "pubDate": "Thu, 24 Dec 2026 00:39:47 GMT"
         },
         {
-          "headline": "뉴욕증시, 기술주 강세에 하루 만에 반등‥나스닥 1.1%↑",
-          "source": "MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16aGpZUU1tUTczX3E0NVZETnR2MUxzUDlZOXh4RmxPek1vZ1FzdWZuNHdkOTdsMmN3S2h4ZHYxMU15NVdqaHo4T0hZOWQ1ckpTNEhzNW5maVNoT0xBTzhlVjB2MDNnRkR3SVdadUNIeDFYSC1ELXfSAXZBVV95cUxNTUxRaERvc2xNWm5rV3N5R1FESDloRzdCa1ZpRzJHWkl2U1RZWDhqSVZ2eFlZdDBDZVE4cHFCTUlLRmdfdWgwdnFaNFFKQWZncHI2VlR1dFpfZjBUOG5ka2JzV0V3WEg1OEtDYmJqLTdNN1ZIYWNB?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 21:29:20 GMT"
-        },
-        {
-          "headline": "[美특징주]나스닥100 편입 차익 매물에 '디클로드' 악재까지…앤스로픽, 개장전↓",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNmpuTjdZMEtnSkFxdl9vY1R5bnZ3eVFDOE9Bd3ZSNWhTYkxqUk92Rk5vVEFOekk0SnZlVGJ3TlRla0o5OC02NDlvZTFYYjE0YWk0OHZjRU9mTkczOHhNS1BKTzIxdE5HbEMyd3JnLWxETHV2WXVmZDZDQlZoVTVidw?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 11:32:12 GMT"
+          "headline": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyeEtZWEtwR21QNUd6N1lRUTNOQ2xtNUhjVXJ2aF83X1dhZEc0eUZQMV94Qmk4eW9peU5RUU9KQWgxaWVPeDZadl9QdWZxdXh1R1NHaUd4RmdOaUtYNUt2a0tBdUVQc0Q3cU96d3p0bUU?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 17:51:44 GMT"
         },
         {
           "headline": "앤트로픽, 나스닥100 편입 첫날 한때 12% 급락",
@@ -182,10 +176,10 @@
           "pubDate": "Mon, 21 Dec 2026 22:05:50 GMT"
         },
         {
-          "headline": "앤트로픽, 나스닥100 지수 편입 후 이틀째 내림세",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQYkhXQzMtRi05cDVkMzRNaEpRTEFhalBLSldiT1o0YTZPcGJueGpaQWNFbmxGTFFpT0FJNVZkYmhNSktHb3RVcXU0bnl1RTI5NC1lTFUzOTZkRzZPTzRTV2RPUlpJakxRbzE1M2NTbG8?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 00:00:34 GMT"
+          "headline": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란",
+          "source": "Daum",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBDM0ZxelRjX2l0MEJmMVpLbUJzN0NBZUxPMFRQOXl5elM5REs0QWJDZkMtZm1qdEd3US1iU1Ata0ZtLU9ObFE?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 23:37:12 GMT"
         },
         {
           "headline": "“한국 폭락때 17% 수익”…S&P500·나스닥도 이긴 바이오 ETF",
@@ -194,10 +188,16 @@
           "pubDate": "Tue, 22 Dec 2026 20:29:50 GMT"
         },
         {
-          "headline": "'나스닥처럼' 코스닥 분리론 재점화…거래소 개편 재부상",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZUlg0MlZXaXlxbWF2cTVINmQ0Rk05MHhSbUhIcFVTcGx3TklDTUxEbm5aUkFuY2VaNlN6cjJrNnhJSFhlRUR6YzRuQUYtY0NheTNNblRVbEtGRzlBY01DdmZWVHhUaWoz0gFuQVVfeXFMTm5ZVWR4ZEtGNElPR1RQLWRFYmJDS1JxWXVmVDlleFBxdFdTbl9BMGJYZy02SWJiMzB5dHd4YXBwQ0RUOXFabzA4dWluVlV3TF9FZGZFSENFc19kZUZYOGF5Uy00czFFNmtBckJXT2c?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 07:28:05 GMT"
+          "headline": "한화자산운용, 총보수 연 0.0055% 나스닥100 ETF 상장",
+          "source": "메트로신문",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95WTVSVDJmN3RxTEx0Yk5TODBQLXVjdEY3ckZQUkJBSmZheENQRmlGbGZ6REpxN05LUmJoaHViOFBsc3B1anlBaTZYNmxSRTJzNm5lZjNCc1VkVjktZHhTbg?oc=5",
+          "pubDate": "Tue, 22 Dec 2026 12:55:03 GMT"
+        },
+        {
+          "headline": "나스닥 8% 폭등, 그런데 이상한 신호가 나왔습니다",
+          "source": "네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUt2eksxdzFBWDlzTzhQWWxqTUxmQkh4OWFCcGwzMzhINlZWckhpNzJFR05hQW4tZWhUbmZaczE2dGtwRDYyTUFPcVZNM1lOVUJXM1E0VGRGQ1U1ZnZIUlp5MEFPMHFUR1lsdE1XVkhuenhkQTlPb2E2VVBnLVRsQkh2NWtJZkVHMzlF?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 22:27:00 GMT"
         }
       ]
     },
@@ -205,10 +205,16 @@
       "query": "S&P 500",
       "items": [
         {
-          "headline": "S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"(종합)",
-          "source": "매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PMGdia0N0YVluaVduQTdIbVJ3SkRpbzN2Q0phNVlUVEl4VktuaVVHTTRWdnVFa0M3ZVNsSUVlRHpKU0ZrVHBla3JhOVFKUzJoWmc?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 19:36:21 GMT"
+          "headline": "월가 “S&P500 8700 간다”…지금보다 18% 뛴다고?",
+          "source": "마켓인",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wOEZtc2VuWmlON3V2VkJZLTlKaWZCUmNpd2Q0S05UMjdoZVRnckl0OXNsejBtQ1ZXeHFZaW9FVVFyWHdoSHdDODItei01dkh6VE9kTC1KeDQ0MkZGM3pySU1GVklNQ1ZuMGg1XzNkekxxU2M?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 23:41:53 GMT"
+        },
+        {
+          "headline": "월가 전문가 \"엔비디아 75달러까지 추락 가능…S&P500도 신저점 경고\"",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rLXEtMlhpVG9YZDdqWU1fUTZqUEhrYXFDbGVGekJqU3hlaTRhSUt6TGdVd3RXTkt4UnFpekI2Y2YxbTFQbmhqVXFTWkt2ZmFra21COHJDZWRNYi1ENWZpTFltNzB2OUdTZWpXMTRKUlPSAXRBVV95cUxPaWdnT1A1aDJXWllRbUVnRmNzZWU0TUV3V1Rsc24tWmJqbVRTTE5ydzJwSktvNkF4TERSa2t4d0o1NWRjVXpzTFlXcjZpSTNFbi1lbzBOc3RNbEdiOVNLTFh1WVRyaERIVUZYX29NeG9OWjBlMg?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 23:20:50 GMT"
         },
         {
           "headline": "S&P 500 이익 전망에서 반도체 두 회사를 빼면 무엇이 보일까요?",
@@ -229,12 +235,6 @@
           "pubDate": "Mon, 21 Dec 2026 21:34:51 GMT"
         },
         {
-          "headline": "코스피·S&P500보다 '코스닥' … 산타랠리 확률 76.9% '최고'",
-          "source": "뉴데일리 경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wamhEWnd4WVNqZkt6UnpqQXh6NFdjZkdwZ0MzS0xOMXlVOURmMVNRem9ZMTRSX3M3TGtMdk01UlBrM1VhczFhTl80b21nV2xwVHU0Vl9wOGxyVklzSHJYbWYydW9yR2d5SlZhem16ZkRXU0NKdFQySmpIQdIBgAFBVV95cUxOZEFJUUhDUE95Vzh3UEdyRjVSVUxnZTJIMUUtejd3T2t3VWNSMlVsY1YyN0Rick9iaHUtQ0tiMkoyOTVOTHN5SWdzTVplT2lnMWhQM3k0bVRIUGk4M3hVY1drbnFYdVlxRkZMZ01WVjlKS1BuV1V2NkFaZFZjdXAzdw?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 05:55:21 GMT"
-        },
-        {
           "headline": "뉴욕증시 저점 예측해 27배 수익 올린 '고래', \"내년 3월 S&P500 급등\" 베팅",
           "source": "파이낸셜뉴스",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4cENJRWwwU25VRGxjeGZUclFGLUlJYVBlVHlZcUhLTmU5dXBWNkZSUzBkY2hkeG9JYXRmd0VkTEp3dkxOcXNrNGduVFJUcjBJZGlVSEkydU1qdw?oc=5",
@@ -247,10 +247,10 @@
           "pubDate": "Mon, 21 Dec 2026 00:21:33 GMT"
         },
         {
-          "headline": "[뉴욕마감]나흘 연속 상승…S&P500 1년8개월 만에 최대폭 반등",
-          "source": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KaDM5SFZiMzFMVm9PbjV3V0Y0b0M2dVVCaHRtOGpCbVJZckRLT0JzcU5SdnlHUHRKOHNQb1NFNWFJOGtWT1hHVjd0ZXZacWJ3VVByVW9mdjZnUjI1b1h3Qi0yNHJGTzA?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 21:35:03 GMT"
+          "headline": "\"S&P500, 내년 말까지 최대 30% 하락 가능…AI 투자 둔화 우려\"",
+          "source": "블루밍비트",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zRkY5Vk85cmliX09rZHJ1S2VfcU5hQWdZZ2hjZkdWSmVYS3M4ZnlFVXYtQ0hXMzNha3l6Wi0xMzlUNHBSUU40SWRwcXJDQV9N?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 23:38:27 GMT"
         }
       ]
     },
@@ -258,52 +258,52 @@
       "query": "KOSPI",
       "items": [
         {
-          "headline": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-          "source": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xaHo5ekxhNmFXNGtKcm1tQXdHZ25oOUt3dGhmdWhDaXhOS0FRNi0wMDV0UnlYdExPV1FtUm5PNk5KX2lIdDlvQWYzNm94Zw?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 08:42:10 GMT"
-        },
-        {
-          "headline": "[마켓뷰] 반도체 수출통제에 美산타랠리 급제동…코스피 향방은",
+          "headline": "미래기금 투자 개시, 외인·기관 '사자'…코스피 0.97%↑(종합)",
           "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OY2xsX3pkbVM4NndlTUpSTUs4RjBES1luWklCWnRZZGhkZVF1U3E5SGNMb3JQeDVUUlp1OHdFdkhJeVhhazgtRHd4bDlxc0JxczVjT0p3VU9NV1nSAWBBVV95cUxQQnlWTlg3SGJxVzJnSno0VHBybHVJaGtDQVBfVHZtam5fLU9aOFdreDY0cnp0YVRkU3hKTW01dGZ0aWR5djBmSGVRUnN1ZkE2UTgzVmRwZU5IelNSV3FZdEg?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 23:00:09 GMT"
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50dWtfYkQxd3FGdGdITE8yTEFXV3Y1OE9fSUFOVWl3dWJDNVU3UTd5bGNJVHJXc2sxN0ZjRTFuQUoxNEhIQjBFWFFOTVlSUGg5ZXBoWHRBSlRvRmPSAWBBVV95cUxNMnB0a0xXZDhhRWQzeWFIVW02enJVYVNvM2JYMzNUYlNubUdhY0J0OEpuQmdsMzdsNC0tV3RSTk9GMmRHV2lPYTRwZlRmZXBsVURSU2ZPczlTTjcxWXhjWHQ?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 07:16:10 GMT"
         },
         {
-          "headline": "외인 13거래일째 '팔자'…美 반도체 수출규제 여파에 코스피 2%대 급락",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPTHFYU3pQUktUUldfU0d1RklBTEtNQ24wcEUxMHVNMllMUWVlbzdEaXhISXV2MmFGRW1kNXotUXhLa3FBYVBUNzBXek5ZVl9XWGdHdnFCdUplUQ?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 06:53:58 GMT"
+          "headline": "\"외국인 1.1조 던졌다\"…삼전·닉스 약세에 코스피 5170선 마감 [시황]",
+          "source": "데일리안",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeGo4RGg2ZFBIOXNmUHNPLV9hVk5aQXIyeEt1VWpkOFluS0R3ZjFFSks1Y0VNdEh0YzJqNE42RC1STFYwNXVfcWZzMUJnZDJNbzduRnRVamlQNmNCTUVJd01hTnVNZ25tRlB4enRNM0l5Smt0bEZuWmVlOWVjUE9WR1FjdE9TVUFQMDgyT0R4R3FkSm5SLTBtZ01wVXRfNURHZmk4cHZqbjhhczc1YTl6UTRkZGp1LUNGMmdRd2tCQW1WbXhOV1A2WnpHVVVBYk96Uk1jd1dMZmt6bjRiNDFXaXlSc2FGQm90cVRJNzdwQlRIUDQ3OVVvX0EydzNqcFRlQnJRT1VSVXA2ZFN3Vnc?oc=5",
+          "pubDate": "Tue, 22 Dec 2026 06:49:00 GMT"
         },
         {
-          "headline": "美반도체 급락에도 코스피 개장 초 2% 상승…기관·외인 '사자'",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3ejU2Nmh5OVlicl9WakpqQ2tyaTBfcUJIZHc2X0pvd0FRN19mSVM2Uy1qajBsbVNYQ1ZaVGJudnRnM0NmT0hQaHJVN0ZxczlYbWJrSFFhVzF0OGFUcHVSRdIBeEFVX3lxTE9ZNS1FTW5WalBXbUZOWUZaWWp5M2JLTzB1eWNEdEVubGFheVI3RW5fMnhBOUtXM3kyVkE0MzBZMnZJUjR3LVlSUFMzOEl2aDlWcGVOQXF4ZFQyTWo0cVlfb3dyZktZVzdDT3ZoclV4RUs4NERjMk4xUQ?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 00:28:06 GMT"
+          "headline": "Has Santa come on Christmas Eve?… KOSPI opens more than 1% higher as US-China trade truce is extended",
+          "source": "경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TMU5lLTltb3VKNU5IN2RTZEZFSlQwaXRMNkxTTzFYalZmbDRQTmd3TkZ4N3IxLVhweFdMRDFXNUdsazFkTUVHT1RlcmNsUW9wUnVkOHd6U19WVGlzX3c?oc=5",
+          "pubDate": "Thu, 24 Dec 2026 01:21:00 GMT"
         },
         {
-          "headline": "배당락 지나면 주도주 바뀐다…최근 2년간 코스피보다 8.5%p 더 오른 종목은",
-          "source": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44bHB1Q2NGRi03RTFxSHE4NUV1WmVVenY1UXVuZTRpdWxEZTJkV3diaVZTSmhCTjFSMWx3bUJMNHA0N3NpUjR3OXdLX2lnS0pNYjVNbnd4MzRxQQ?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 22:39:14 GMT"
+          "headline": "기관·외인 매수 속 코스피↑",
+          "source": "KB Think",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzVTJlVktMNVRiZjBJcndSektHdkNUNlpPVi1USFBIZnBPY01QQWs5WkppZHZMSFhHMF9WYkZPdFRHV0FTc1UwYktuUmRDTWJnV3NnSW5ObVN2Z2M4NURYYTlyalJ4ZDAzUGx4WQ?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 07:00:45 GMT"
         },
         {
-          "headline": "코스피 산타랠리 쉽지 않네…“연말까지 등락 장세 전망”",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkZxeS1KcHJGMXFmSm1NQURuczdlWWtOQXBHZ2RRckQ3UHpmcUFNTEE3YlVLNjB1SmF5VlcxTHFobVhObWtqWVplVWgwQ0xsb0JZU1lCcVotT2tXellXUHNnUFBSbTJCZkJBSTduMVhITzdPZDM3VWNoelVsbndOYw?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 22:58:59 GMT"
+          "headline": "코스피, 개장초 1% 상승 출발…코스닥도 강세",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Yc0Q1UWFnZ2MtMmtZanVXNG9QQ1o3M0lkZnRkR2RkTmQwaWFnQVBOcGN1MXhJNldwM1V4dWNmZk04cDh6RFNJYy1tNGVUM241RUV2NG9sOWUtYlHSAWBBVV95cUxOWERhT0tzejZBek1RZnJ2Y1NpUTlJTk1LZWRJeUt5eFV4VkQ4dnF6SHR4MTlsYmtDaFM3UnZva0EyWElzd1NFM1RvVnBFRmtZWUxFcFNiYVI3U1hGWUdMZjA?oc=5",
+          "pubDate": "Thu, 24 Dec 2026 00:05:36 GMT"
         },
         {
-          "headline": "\"2027년 코스피 최대 9000포인트 간다\"…정미년 주도주는 '반도체·이차전지·방산'",
-          "source": "아주경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9udXRCYjZKOU9YN2lEMUxjekROZmZRYU9NTTd4cGdjM2p6Z0ZweUQwQ1UzVjlBVnNrV29CbXQ1SHdqNTZpTExuTnNfRXg5Uy14NE5NbVF3N1hxdw?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 05:21:51 GMT"
+          "headline": "코스피, 미국 반도체 수출 규제 우려 완화되자 1%대 상승 출발",
+          "source": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81ak56MDM1d1lfdk4xaWh3QVZjNzEwRTk4dDRmT3lNX0JIOXdiTlRXYnJueUl4T2JIU0h5dW5kZmsxTTJkTXlQdDdGLVVaSlo3WXZLQkR2Ujhpd0NrWHpTTnk0c0FpbDAzWmVUWURxV0VFWk9rY2fSAXZBVV95cUxPRVNYVEFycExrUnl6NTNtVkl5Smxhb2RJbTU5ZWJEaVlOZHZfOXRRUE5JdUV0X0JsYkpkdk9pVTVNZW5KZDBEMVNud0I4TkcyZ3dGcmpiWDlGelJLNVcyZi1jSEtKVFJVZmNnd0VwNmw1UzE0RlJ3?oc=5",
+          "pubDate": "Thu, 24 Dec 2026 00:43:29 GMT"
         },
         {
-          "headline": "코스피 5000대인데 \"5만도 간다\"…존리 대표가 내건 조건은",
-          "source": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zNEJZZ29WRzZNbXMzS1VMNWhQV21WRGNkQ25PTWNLMlJZY19wVnE2SnFlOGVLenJCMExfanN4RUNfTHdjWWRSWXhIX0RyTEpMR1owSkg2TW5fUQ?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 06:28:24 GMT"
+          "headline": "코스피 장 초반 상승세…5300선 근접",
+          "source": "강원도민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SakFfcXNhWWhBdDluM1JNcVRMME5JbUdSNmhRSDFXdk1tbV9DRGZtQ1NZV0g4Q2hzQWVicGQxN0JFMmF0Q3lqZTFRTnM0bmw5SHd1UlhMSlYtS3pNRTNrbldNRVBtc1k?oc=5",
+          "pubDate": "Thu, 24 Dec 2026 00:26:54 GMT"
+        },
+        {
+          "headline": "코스피, 0.97% 상승 마감…기관 9천억 매수",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuZ0ZHR3dxeDIySURLVC1jOE81Y1VlRmpqWVJ6TVN5RVJVQWIxcnJsZXhnbEVRSVROSEc4dFlKa2theHdpM0ZIeHhiZ250dWRnOGVTVm9zSFNCTF8wZEdmeFhGMEJYaHc?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 20:23:00 GMT"
         }
       ]
     },
@@ -335,10 +335,10 @@
           "pubDate": "Wed, 23 Dec 2026 06:38:08 GMT"
         },
         {
-          "headline": "[속보]코스닥, 3.74포인트(0.50%) 내린 740.53 마감",
+          "headline": "[속보]코스닥, 6.03포인트(0.81%) 오른 746.56 개장",
           "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OSVEyUGZzbFZLS0k0ZjltVk1KNm12YXZJeWFtRU9XV1FOQU5HYmdiWVNxZ1lvZ1FiZDNYWDRuOWZ6dFVoNjZzQ2ZDb0RfQ19QZXIxVGJzWnlKREFnYWR6Z9IBeEFVX3lxTE1ZRmFzZkN5eHNQSU0tZ0x4LXp1X2pQNENOdThoQXdLNFJUOGp1TnlCXy1mUXltd0dvOTdKb0RlQVNUcnpBcTl1cVBsN0VNWS1wczMtLUNFYkcxRXExY0ozTGh5YUI5VDU3M0ZXMlE4ZVVfQXVxUUg1ag?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 06:36:56 GMT"
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lTzVtdm1hUlpRdWJfajVpRWFuT3VmR0JaeTdLVEt4anJpS0JuQTlpNkgxZzlJNUtpN1VXM3dTU0tsNnczMU5kS0NscWUzMmppVVc2ZTR3Ymtpdkdud2NNTVJ3?oc=5",
+          "pubDate": "Thu, 24 Dec 2026 00:01:20 GMT"
         },
         {
           "headline": "코스닥, 올해 산타랠리 가능성은…외국인 수급·거래대금 회복 '관건'",
@@ -417,12 +417,6 @@
       "query": "AAPL",
       "items": [
         {
-          "headline": "AAPL 지표: RSI, 이동평균선, BTC 대비 강도",
-          "source": "CoinGlass",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpRmhBa2FQOWkxVWhlUGpWR21wSTVoMm1SVXBTeWxUSkVteG1wc290emdQS2wxbUpIMkRYUnNzb0dRN3RGdmxSRFZDd2dKYTI2Y3k3bVVxdFRjOXRMZXR6eWV3TTNnQQ?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 22:33:19 GMT"
-        },
-        {
           "headline": "애플, 아이폰 수요·AI 수익화 기대…적정 목표주가 400달러-요크빌아이브스",
           "source": "마켓인",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OV3lRcEoyM1JEZmZ3YU9iYlAxUWpBUjNsaDlDbW5FbndzcUJFb0dUcUtYQ0ljNkRLeW9Balppd1ZLWm9ZdlQ1dFo2MUpkUTEzc1J3ZVliYXY1eWVUSktxRENOTWplbTBva29fYzBCWnI4QWc?oc=5",
@@ -447,22 +441,28 @@
           "pubDate": "Wed, 23 Dec 2026 01:31:38 GMT"
         },
         {
-          "headline": "애플(AAPL)이 제2의 코카콜라(KO)?...에버코어 \"슈퍼 필수소비재\" 평가",
+          "headline": "애플(AAPL), 홈뷰 공개에 사상 최고가 경신...터너스 첫 대형 신제품 통했다",
           "source": "코인리더스",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsT0UyTEpKM3JEZUxuWmp0LWNVUHpBazBuVGZvdkhzdTFjVmF3V1BLZ19mZ2tTSFNPd1EtTnJVRmtYelpEajJlWDh3?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "headline": "DIREXION AAPL DEFINED INCOME BOOST ETF (AAIB)",
-          "source": "머니터링",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90MHVvR0FHVXhISDFzdlN4Zy16dnVkMEFfOGtoWE1ZWG1EUEVIUU9Tdk5UN0luV3NBV0JhNE4zaGc3Ti1UaFBNWlE3MkZEUQ?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 08:00:37 GMT"
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Wc2Y3MHczakxPdmJscjJYZ1I4NWtBWlNZR0RCeEhEX2I4SUtUbWNPQ1lXLWQxUkVuWS1VMmVkYmN2RnI5MThTd1NB?oc=5",
+          "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT"
         },
         {
           "headline": "공정위, 애플(AAPL) '아이폰 16 AI 기능' 부당광고 혐의 심의 착수",
           "source": "인포스탁데일리",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yZEIzbzNrSVBYRHJRbnhUMkdTSkdpY2VQa1dVTFFIUzkyRUxVZlFhZmJ3VmVNNDBsN3lxSFBQY2NCcFF3M0JxM0c5YmZ3QUF5eDlkZEtuNnBnLV9DMmJjNW90UUo5MEEyQ3lfY2tVUjdsYUhaVVE?oc=5",
           "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "headline": "애플(AAPL.O), 엔비디아(NVDA.O) 제치고 시총 1위 탈환...AI 투자 아끼고 역주행",
+          "source": "알파경제",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XUnI0M1JPNFppbGpRd0lKSXI4VjVMZW9IZGJDM2oyS3JFUmN4NWFwc2tHbGxwdUdfM2oySGFBTG4wOFNrN0hCSlJLQjAyTjdCZ21BT1ZTYzE1ZXBTTFExNUhVMGFNanFVNzdfczV3?oc=5",
+          "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "headline": "애플(AAPL.N) 4분기 실적..관세 환급 제외 실질 총마진 방어 관건 By 알파경제 alphabiz",
+          "source": "Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BT3NBNHVodjR1bjJYaW4zXy1GN3M1S2duTVhIWjBtbWpES3k0MWNFdTVNM2tuTzJrQUlvanNCblBqWE1hNE1aTjc0SERQNHFrblVadHlZcUh2ZlNVdURzY2VZRzA3YXQ0THRjR2xpakY?oc=5",
+          "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT"
         }
       ]
     },
@@ -488,12 +488,6 @@
           "pubDate": "Wed, 23 Dec 2026 04:06:00 GMT"
         },
         {
-          "headline": "구글(GOOGL.O) 딥마인드 핵심 연구원, AI 안정성 경고하며 사직...\"AI판 체르노빌 사고 발생할 수도\"",
-          "source": "알파경제",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41aGM1dDZBRDdESzZJZHRlRWRWeW9QLUNJN2pSc0x0RllFSWM0ZW1uUkc0R3BaZm5vQU55ejhUcWxwRWctUFRObHctNWZYNkQ0SmxZVnZMaDNpNnBGUTBaU3JkaHdXWkhYYk5wdDdR?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 22:52:46 GMT"
-        },
-        {
           "headline": "구글은 검색어가 늘어도 AI 답변 수익화가 아직 낮다고 인정했다",
           "source": "네이버 프리미엄콘텐츠",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVpMMVZCMFg2LU9GU2pYemdYTnpINVQtc3IzZ3FYX3V1R3pSWUlLcDJzc21XNjFXUXExeHB2bGtOMnpfUHpRYnhqa3JaMGdhb3VSU0ctakt1Z2NWb3FNYlVyeWpqRFlUVnJYQmtFZ2stNnNQTzFzT3VGZm9ybEFvcTJhSW9ySVplbXpkS3JYdUtCZw?oc=5",
@@ -516,18 +510,18 @@
           "source": "토큰포스트",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Bb2xoYlBSSmlJdFFpVUJJWVhVd2dZU3BVTFlUZFFUY3p0czdQalpvNDEtRkRsZEtPXzU0R2JKMDV6M3d1VXZQY0E0OUtuTUVS0gFWQVVfeXFMTlpURmlJVFNBVVVYN3lYX3pKUjQ4V1Q5NTc5SFRWVlVQeUNPUHZCQURmZ0c4YmlFSTZhbHFUeVRhei1zeWFSWWV4TVlqSzRCaHVSNFB4dXc?oc=5",
           "pubDate": "Wed, 23 Dec 2026 19:47:04 GMT"
+        },
+        {
+          "headline": "[美특징주]레딧, 구글 데이터 공급 계약 연장…AI 수익 확대 기대에 주가 5%↑",
+          "source": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeHItTk9sQkdIdV9RcFQ4SDhKUFFqVHdfakcwcWo0ZzBrdmtsN29iWXhyRWg1UnJqTFFLLUNPVnlPRENwZkplc2hnalo4ZHFfVG15UWd4RktRY1h4czRRVHM4Yk1ESzlIaW5tWjM4NWRuWldSTzdXNlFWT1FDQkU5Zw?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 16:33:03 GMT"
         }
       ]
     },
     {
       "query": "MSFT",
       "items": [
-        {
-          "headline": "마이크로소프트(MSFT) 주가, ‘퀀텀 세이프’ 보안 강화 조치에 힘입어 39% 할인될 전망",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUFzUWdjWFdtelZDcnJhcElOQmpUQTV0emNLQm14a1RvTGJiMEVCTHB6X0ZkYnhCTmU4ZTViZVRIRHBfUFY0azdzbl9XcDk3bWlMelFlZ3o5dlRUWUUydzFqeHZ0R2swNXhTMDJYVTZMRmZoSXkzYXdtX0l0Y2ZFX2MyQ1ZRXzB6a3FRSzJEQkvSAZYBQVVfeXFMUHV1dXNBeU9jT1hkRFp4YnBuYmVxQmhkVjhCQmFSVHhndzlYdWQyODRYWllWSzUycEZKejJSSWlGZnV5cGQtNWNDUHFZYTRpNm1wcV8tNnF0YVlFVXJUamF3NlZoeThtTnBRcnNCblRUUk5leHNyb3R0Wm4zZ1dzdlZGdUdGMElxOWc1QTRuQk9OcmFEdGxn?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 14:12:29 GMT"
-        },
         {
           "headline": "Microsoft Tokenized Stock (Backpack Securities) 오늘 Indian Rupee 가격 | 실시간 MSFT",
           "source": "INR 변환기 및 환율",
@@ -539,6 +533,12 @@
           "source": "CoinGlass",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ycmo5U2tITVlrRlAyNngxNlg0TkFFa2lQZDZqVlRpMjBTYk9hejZnNkdYVVNSSnVrR3VtRE16a0xuaVBXNVNvTkhVbWZSTlFNMlRIdVpWeldLVDNPenF6MHBTVUJOUQ?oc=5",
           "pubDate": "Mon, 21 Dec 2026 22:08:25 GMT"
+        },
+        {
+          "headline": "마이크로소프트(MSFT) 주가, ‘퀀텀 세이프’ 보안 강화 조치에 힘입어 39% 할인될 전망",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUFzUWdjWFdtelZDcnJhcElOQmpUQTV0emNLQm14a1RvTGJiMEVCTHB6X0ZkYnhCTmU4ZTViZVRIRHBfUFY0azdzbl9XcDk3bWlMelFlZ3o5dlRUWUUydzFqeHZ0R2swNXhTMDJYVTZMRmZoSXkzYXdtX0l0Y2ZFX2MyQ1ZRXzB6a3FRSzJEQkvSAZYBQVVfeXFMUHV1dXNBeU9jT1hkRFp4YnBuYmVxQmhkVjhCQmFSVHhndzlYdWQyODRYWllWSzUycEZKejJSSWlGZnV5cGQtNWNDUHFZYTRpNm1wcV8tNnF0YVlFVXJUamF3NlZoeThtTnBRcnNCblRUUk5leHNyb3R0Wm4zZ1dzdlZGdUdGMElxOWc1QTRuQk9OcmFEdGxn?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 14:12:29 GMT"
         },
         {
           "headline": "미국증시 다우지수 '상승'..보잉·알파벳·아마존·애플·MSFT '활짝'",
@@ -576,6 +576,18 @@
       "query": "NVDA",
       "items": [
         {
+          "headline": "엔비디아(NVDA.O) 칩, 이란 드론에 탑재...美 수출규제 구멍",
+          "source": "알파경제",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVMks2NEJiWXlnQVVEQVZwTnpjZEVHc21SRFZvZzVEd2w1dmF0cU83cDF0V0Y4RElhcVBHcDVRMzFDVWlaOTF5WWVOc3l1cGxuUmpKZE55WGM1X2M5UU1DMTRnc1lBUDB0NEN0RU1R?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 22:42:03 GMT"
+        },
+        {
+          "headline": "엔비디아, 테슬라, 디즈니",
+          "source": "마켓인",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xV1pxVEhrTnNWS095ZXd2Vlp5dDBsOTlaS3BBZ1VvV2ZPbmtuODl3dGhxQk9kR0ItX2JoYWlxZmNGemEzSFhkOVJ0SmNwOXZUbDJVVFd5eEE0eTVSWktDVWZsdWE2T3JkcXg4elhxWmFTTGM?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 22:40:03 GMT"
+        },
+        {
           "headline": "[빅테크 예측] 엔비디아(NVDA) 주가 4.6% 하락…S&P 강등에 확률 100%",
           "source": "코인리더스",
           "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fQWlNOE5hV19KUmRWeC1XTWY2SkwxcnlFUWlyQm1XZEFGMDJZU1ZVclBHYVJ1NTBBS2tmSjVyTVNuYUE4MzZTMkd3?oc=5",
@@ -588,10 +600,10 @@
           "pubDate": "Tue, 22 Dec 2026 23:02:49 GMT"
         },
         {
-          "headline": "엔비디아(NVDA.O), 中 우회 수요 챙기더니…동남아 고객사에 중국인 퇴출 압박",
-          "source": "알파경제",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XYXJkaU96RWJyTUtlTkhQS2llczF2S2tFNklKX3pBNVpITFdoR1NXNkdIUE1reGtsZVoySmNOQ1JPQUtSSk5URFc2RFJYNUwxRDRBYUgza0NidmY1b0w0WEpOQVVtNUVzWHZKdl9R?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 22:52:43 GMT"
+          "headline": "엔비디아 주가 S&P AA- 강등, NVDA 영향은",
+          "source": "FinanceFeeds",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjcyYW42WGdCakU0bXI5N016RDZWZ2pndlh2VWJLd2xFcUw5a1Y3ZV9DeGRmYU9LenJYRjRFbS0ydWdKSF81TlFDNmxMX0VGMzR1alpuZXQ5cjJhZmRIekt4SWRTMG5XR3daT3JnTWNFOUROWWVfNUZvdVc3T0lpbw?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 10:30:49 GMT"
         },
         {
           "headline": "워너, 엔비디아($NVDA) 조사 지속…황 추가 증언 추진",
@@ -600,28 +612,16 @@
           "pubDate": "Wed, 23 Dec 2026 16:27:38 GMT"
         },
         {
-          "headline": "엔비디아 주가 S&P AA- 강등, NVDA 영향은",
-          "source": "FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjcyYW42WGdCakU0bXI5N016RDZWZ2pndlh2VWJLd2xFcUw5a1Y3ZV9DeGRmYU9LenJYRjRFbS0ydWdKSF81TlFDNmxMX0VGMzR1alpuZXQ5cjJhZmRIekt4SWRTMG5XR3daT3JnTWNFOUROWWVfNUZvdVc3T0lpbw?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 10:30:49 GMT"
-        },
-        {
-          "headline": "[美특징주]엔비디아, 스페이스X 2500억달러 규모 AI 반도체 구매 전망…주가 강세",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNW85U0dNQ0JadHppNU9qLUFKcGhCZm1PenNqZmJOYnpldU5WZ3BucTA2TTdaNUQ4OEhXQnhlRWNiTlJkVEN5Q3FPTmdUcTRyOFhnR09LYm9mSVFxdkU3dXFWZmt4ZHdjQ2hmMk9hR3ZCNEFGTVhOa1ZseWg0aTRCbg?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 20:54:27 GMT"
-        },
-        {
-          "headline": "\"엔비디아에 새 CEO 필요…MS 출신 파커 CCO 추천\"",
-          "source": "KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qemZxdVlsN1I0bFhzS0tGdDJqRTVwbnczd2gwMlozelJ6TG1qUUFXaDBERmFGVGM5R0h6RDhzdHpMcHdlTmdQVW5qX2Rtb3FtY0RBVjgwUEZvVzBCMThtQ0VDc1JuNXlHYlB1X1pLNUZiUQ?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 01:04:28 GMT"
-        },
-        {
           "headline": "GraniteShares 2x Short NVDA Daily ETF (Derivatives) 거래소 NVD 마켓 | 매수·매도·트레이드",
           "source": "CryptoRank",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ3dXY0dKS2hzX3Q3S05sVW1FMXg2TEtRbFo2T3p1Xzl5T1k2Mzd1b25tdWtnT0Q5WkcxSjdxMTZzTHp5VlBKTzZNeVplOFc1bkpHNVhSTnBUNkJZOXRURF9DNXFtZV9HRzZ0S2lGUkNmbmdIOUF6bVNDc2tBNS1wVlY3TkU2UUI1dHptU1ZoZl84T2JI?oc=5",
           "pubDate": "Fri, 18 Dec 2026 09:40:03 GMT"
+        },
+        {
+          "headline": "엔비디아 NVDA(NVIDIA CORP) | 이익전망",
+          "source": "초이스스탁US",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SV3ZFeS1adXZFam1BOXN1LXR5dlZNcG5idG03RElvX0UxQlg3Tzg4QTk3N29xbm9WNEtfblAwRm5JbFlKM0pBb19faS1aNzE2cmhnUlJ6eWFlNThoQ1E?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 14:16:56 GMT"
         }
       ]
     },
@@ -629,16 +629,22 @@
       "query": "TSLA",
       "items": [
         {
+          "headline": "차주 집까지 스스로 달려갔다…테슬라 ‘사이버캡’ 개인에 첫 인도",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iYU5HSHZjV013QTZCWTd3UGlmLXFVNXlvZGw4M2NqWl9HanFtTzRsbVVWQWM1TFE3dVYwTTdhV0szODExWk1oMEwzbVdMdw?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 22:03:39 GMT"
+        },
+        {
           "headline": "테슬라(TSLA), 중국 부진에도 월가는 긍정적 평가...내년엔 회복할까?",
           "source": "코인리더스",
           "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54NXA5UW55ZFRuRm9BZkFxajRldkRzbERfd09VNDlObUcwLXJNTHFTbTBjUWZfWEtZOTVuanhsQlhrWEd1MFR6Zm53?oc=5",
           "pubDate": "Wed, 23 Dec 2026 11:00:00 GMT"
         },
         {
-          "headline": "[美특징주]테슬라, 오토파일럿 사망사고로 유족측 소송…개장전 '약보합'",
+          "headline": "[美특징주]테슬라, 개인 고객에 사이버캡 첫 인도…주가, 반등 성공",
           "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMl9uTkZPdVFNTThYN21IR2JUMlVpUlUyYXk3UjNKOFMyRmVka1k5UDlDYzZuclJrVzBMRXlPMGZ6aFV5dEhWRG9tRmlHVHhjNF80UlZvcXR2UTRhWUh4aElHdUd2U0xNRnFLTWp4QWt6SERRM0JBTnhIemVKNk9VYg?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 11:15:30 GMT"
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXZnYVExMmRnTFZ5VEJlYU05WTByQ3E2blRNbGJ5YzI5cFZkT2tjRGN2TjlfX1VWcnBGcTJWbXd2dUlONDBWTGtaZ1QxVnBmdW9nVWZPMjJrTXA1akNYeVNCTExsNTFUZUE2Vm5RRERYVWZvRVMzVTd0aDdYd3k0Yw?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 22:32:59 GMT"
         },
         {
           "headline": "테슬라, EMAG 자산 인수 독일 승인 획득: TSLA, $389.44 지지선 부근에서 횡보",
@@ -669,12 +675,6 @@
           "source": "인포스탁데일리",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMSG4tQjlNRzdiVld1YlNvMHZxa25fNkRvU0R3NWp1QUJrcXZ4WUtHUnREcFVoSjFfQi1Udm9XUEU5d3BxcFBPcFFjdWdFa3lNWGNfQVBKZ3ZwMDJ0WmM0YU1LNzJ5ekdiN0pkVndmSDlFanI0Z1E?oc=5",
           "pubDate": "Tue, 08 Dec 2026 07:27:50 GMT"
-        },
-        {
-          "headline": "빌 애크먼 “테슬라 로보택시가 우버 무너뜨리진 않을 것”···그 이유는?",
-          "source": "Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNc25PbGNyZ0FxTUkxY2ZrOEJOZkotVlBIeVlVckQ2UEVEdEhhUTFoTmYxOURQZHRXS0M3SWlzN0h3dmpXQkxSRHFMbl83enFVc0Jyc20wZkY0Z0hXNDZmQkpZenZRNlpEQzFrRzNLSVhyckFldUdkUlI5cE1fYmFrcHhzb2VGWWN6VlBtNXV0SXp1aWZlekFtU0hSdXhCQjg5OW1tYTRxZWk3MmtHTTBsaFdiYy1lUklhaEZXcXFpT1d4V2VFRkZkYWIwTTdKSlV5bE4yTnVUbjFsNDhCbnJENjEySnFxREJmTTczQjl0QmdyM3k5bm5WTl9ZTWQ3bHdMOVRaMnVxTlpwdER4d0VjNzV0X0RaNzVsR2djTE1NS0Rma2FSMUk5NEI0TlEzaVhtZV9kSWdqeWduTkZ4VHFyY0tPcVE5bS16SlRkdkJfVzh3X05rR3c?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 08:21:12 GMT"
         }
       ]
     }
