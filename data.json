@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:50:25.017Z",
+  "updatedAt": "2027-01-02T15:10:18.968Z",
   "watchlist": [
     "005930.KS",
     "AAPL",
@@ -21,7 +21,7 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=005930.KS&f=sd2t2ohlcvn&h&e=csv"
+      "error": "TypeError: fetch failed"
     },
     {
       "name": "AAPL",
@@ -35,7 +35,7 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=AAPL&f=sd2t2ohlcvn&h&e=csv"
+      "error": "TypeError: fetch failed"
     },
     {
       "name": "GOOGL",
@@ -49,7 +49,7 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=GOOGL&f=sd2t2ohlcvn&h&e=csv"
+      "error": "TypeError: fetch failed"
     },
     {
       "name": "MSFT",
@@ -63,7 +63,7 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=MSFT&f=sd2t2ohlcvn&h&e=csv"
+      "error": "TypeError: fetch failed"
     },
     {
       "name": "NVDA",
@@ -77,7 +77,7 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=NVDA&f=sd2t2ohlcvn&h&e=csv"
+      "error": "TypeError: fetch failed"
     },
     {
       "name": "TSLA",
@@ -91,592 +91,64 @@
       "low": null,
       "volume": null,
       "ok": false,
-      "error": "Error: HTTP 404 for https://stooq.com/q/l/?s=TSLA&f=sd2t2ohlcvn&h&e=csv"
+      "error": "TypeError: fetch failed"
     }
   ],
   "news": [
     {
       "query": "미국 증시",
-      "items": [
-        {
-          "headline": "긴축 우려에 뉴욕증시 하락… 스페이스X는 AI 무단 활용 논란",
-          "source": "네이버페이 머니스토리",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuSHBmMUVoQmJ4ekRDYVhfR19tU2NwS2VlaU5xV3hfbEJycnBuNjlyS0pCcEZLdWx2NmhtZ01sWFNvazE1RV9WdUIyeVhuX25EanZsYkpBLV8?oc=5",
-          "pubDate": "Sat, 02 Jan 2027 05:56:53 GMT"
-        },
-        {
-          "headline": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나",
-          "source": "매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGR1VrUVNxY2h1dnRHX09IdDhHZlJMNjRJQTJYTVJlTWZXRnRkLTNWcDFtT0lVTHNHM3FaeVNVQ3Mwa0F1R0xRUWgxay05R0RITFE?oc=5",
-          "pubDate": "Sat, 02 Jan 2027 01:36:43 GMT"
-        },
-        {
-          "headline": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어”",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW1XSWUwc3VyeHFLcXVNZWIyNlF6Vm83UUxFeEt2QzRDSEhMcEJUM05tV1FKWF9DWi11UWl0MG1fTGNDTFdkandpQVhDYnpqdzJDRGMzM0haV0o3cUxCa3FHekJobndfSjlFX19XWDhTVFN3QlA1QVkxVDY3TGlyY2xSZERRNWRkUXFZ?oc=5",
-          "pubDate": "Sat, 02 Jan 2027 00:40:00 GMT"
-        },
-        {
-          "headline": "국내 투자자, 美 주식보다 채권 더 샀다…3개월 만에 역전",
-          "source": "서울경제TV",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGUkRtb0dJUEVNNllrVFBJa0FWenMweHpRWGthcVNrOUJtNGE0dmhaUGx0bWE5QmJQdHdDZTFEeW42WXlFRF9MZExVdWtUaGl3bFFjdXJDTmIyR1BpTG9USnh3OFA?oc=5",
-          "pubDate": "Sat, 02 Jan 2027 03:42:44 GMT"
-        },
-        {
-          "headline": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02M2lrTkp6aS1iNEdlRjNxVmFUZUx0cHhNOGhTWV9PTG9iWmZnSmtoc2lNQ2lVVlBrNy1yU3VnYjF1bE51Qk9lSHlrWjJQTDRrRHFVR2FlSEcxU0HSAWBBVV95cUxOLTV4MkdzbHVSTm9Pa0h6SzBIOW9TVFhDUXh3ZmttXzdpeUJfRThaUm9OY0pDTXJsLXBFekNNMlJPYmJpd1o1d052LXdNcTFNR3dadElQT05IRUNCN2htYmM?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 01:46:18 GMT"
-        },
-        {
-          "headline": "[미국증시] 연준에 달린 새해 증시…월가 8325 제시",
-          "source": "자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qa2pvODZGSGxEeFQ0VUtlbTRIWDhXR0M3d3R2YUxXLWZjZmlXNkpzUGttUmxRWjJ6ZDNuVGNsZGlLTnRyamJmVnFXMzAzdkp1VEZsSTdyRFVRdnRkeGxWWXNsVFdOeUZm?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 01:10:00 GMT"
-        },
-        {
-          "headline": "미국 증시 휴장 사이 비트코인 급락…중동 전쟁 공포 확산",
-          "source": "코인리더스",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pbUhuVi1hTnNsOUZvSUlpMEYxRUtCejVrZ0JsajFnZTZiR0VoOW5LajhzMEg4dndNSC1KZkVyRlNRa2JPR3M2TFdB?oc=5",
-          "pubDate": "Sat, 02 Jan 2027 05:44:00 GMT"
-        },
-        {
-          "headline": "머니마켓 ETF에 4조6000억원…개미들, 증시 대신 현금 쌓는다",
-          "source": "핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RWGVucTE5cjd1cEtMZE5ULXBjUVRjdWVRS0N3aTNyMDl4ZUtwaG1jUkxocEVxMXVzNVJqbXA0SjNkcFBEZG82aXp0OHRDUHlrMUZLdXNobjZFcDhZdWFDLTZDdS0ySUVpdVc4UHNUb01kV1U?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 23:04:56 GMT"
-        }
-      ]
+      "items": [],
+      "error": "Error: HTTP 503 for https://news.google.com/rss/search?q=%EB%AF%B8%EA%B5%AD%20%EC%A6%9D%EC%8B%9C&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
       "query": "나스닥",
-      "items": [
-        {
-          "headline": "산타 없이 끝난 올해 뉴욕증시…나흘연속 하락(종합)",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzY3dYTkM3S1Uxd1JObmUzSXdHdTdQNGREcHpjTW00M3Q0RnFRQ2NETk5DVHhBakxQN0h1S1hlNGNILWFUbTI1bG9kVXdZQ1FuWGszOWxrRDVETUXSAWBBVV95cUxOd1R0SmlOYTdLT05lelM2Q2tMcjBNd2ItNi1wSUpPOWJiQmZoWUF6SWJUNFJfQk81Mno2b1NsbUxGY3hzRC16VUp1d1loRWhCNU9Pcy01X1VNTnN5TW9PbzU?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 22:29:47 GMT"
-        },
-        {
-          "headline": "[속보] 뉴욕증시, 하락⋯나스닥 0.96%↓",
-          "source": "이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKLXYtZDZSTkpVcGpZUmNtRkVtSXZFRzhGYjhMTUZ4RzkzdE81aElKTUFPdTVZRUNtakNSUFVEeXV2aFFwVUd4QVN5cnZBVkpIT3Z1bQ?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 21:10:00 GMT"
-        },
-        {
-          "headline": "3대 지수 나흘 연속 하락 마감…나스닥 0.96%↓ [뉴욕증시 브리핑]",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HX3BZeG5CQjkzX3ZTYjNzNXQ4SHpfMF9FeWxzNl9jbXNDaUJyWnE1SXd3N0c4cnlNUzRJV3NJWThpTkg0aldKM202U2QwdGxsZnowNklvRDczZw?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 22:51:25 GMT"
-        },
-        {
-          "headline": "[서학개미 레이더] 나스닥 2.76% 털린 채 새해로…첫 장은 4일",
-          "source": "코인리더스",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fMkhmVHlNMUlOTlRRN0x1eEdKcXhjYUNUbkhDY2dWS0VzQkV4QkdLQlBjOW5VZC01TExzU1VwWXZ1ZW83bUdsemxB?oc=5",
-          "pubDate": "Sat, 02 Jan 2027 00:48:32 GMT"
-        },
-        {
-          "headline": "마이크론 4.54% 급락·알파벳 1.6%↓…나스닥 2만5000선 내줘",
-          "source": "메트로신문",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkRFZlbnRvM1FXYWhvUzNXUUd4MGo0NE9WbGt3a3dRcnBLeUp1MmphcURMWW9fOWJpZ1Uwc1NiT0doRWMzYnV6VFBscVJBdzYtSFIwWE5DbUcwRjdlZDFESQ?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 00:40:32 GMT"
-        },
-        {
-          "headline": "뉴욕증시, 유가 급등ㆍ구리 관세에 하락⋯나스닥 0.96%↓ [상보]",
-          "source": "이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Eb2NzRVBfZTVxYjBETnFRNWVJNUpJdnVPOUl4dTJiVHdacWZ6Yy14ZmlsNlJKbWdfUERNTWFTb0lpdGQ0bUw1bUNGbXNRLWQzYmJqbA?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 21:35:00 GMT"
-        },
-        {
-          "headline": "뉴욕증시, 유가 급등ㆍ구리 관세 우려에 하락⋯나스닥 0.96%↓ [종합]",
-          "source": "이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HZDhmUEZfR3VPUms5VnhiOWRXcnJwTzY0R0sxTFVuVHZ6Qm52TERoUk5CYjBRQmtDa0pwUExMbE9rWW5kcXMyT3BWWU43VFgwYXVHbQ?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 22:16:00 GMT"
-        },
-        {
-          "headline": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpRUgxU1FubWVrV3Y2LThFdTdELUxGdEl4ZjZtdzlMenFqR1U3dml0bWpOZEcwWFF2MkFnVDRNWjFHbEwza1pIUGVYNV9vSURxaW1JekV1R0JIQ1HSAWBBVV95cUxOVFdaeWJ1TkZXc2UyYzRRNG5DZW10MHBwM3h4VE9WdTZQRl9rNzE5bm9USWZYYXl1UG92QUpfcTFSX2xPaDF2bWRMWmdKOXNxYzNLS1pMZE93MUtlVnIzekM?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 21:18:42 GMT"
-        }
-      ]
+      "items": [],
+      "error": "Error: HTTP 503 for https://news.google.com/rss/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
       "query": "S&P 500",
-      "items": [
-        {
-          "headline": "“막판에 트럼프가 망쳤네”…美 증시, 85년 만에 이런 일이 [머니+]",
-          "source": "에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xU3pzdFR0dldDOVg0dVB4OFVhbjU0WmRGSndFOUpWTnloTzZqWXVROUgta2NSblNhcEgzOUZjNWQ2aWlEcGNLZF9XaWpWSjJsbUE3LUlxLWtXUUk?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 03:10:55 GMT"
-        },
-        {
-          "headline": "스콧 루브너의 연말 전망, S&P 500은 왜 하락했을까요?",
-          "source": "네이버 프리미엄콘텐츠",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXNWMElYd3hCaEw4WFNHVXBBdElwRDdyMjEyeHl5RGw2bllrc2Ixc2dmc3BreUtkd1c2bEZieEU1X01FazByU0hVNmduak9wWDY0aUhPNG9uVld1LVJXcEd0QmpZTTU1SkpNZHRZeGJyM0dJcGhpMWVJWHBtWE5jemc4VldLdnJDMHpsQU1INFQ?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 23:58:00 GMT"
-        },
-        {
-          "headline": "2026년 S&P 500 최고 상승 종목은 모더나, 최대 하락은 Fair Isaac",
-          "source": "Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4RmJZWWxZTjJodmZHS2o3T3k4Zm11X0x6ZThVVkpqTWVjd01EWXV1N0RFY25velhxSzluWG90ZWw5bnFmUWRSTk93LVpjSlZMY2c3M1RMZzVYZFhGaFRaOFFzYXE4WWdBcDRRVDF0NUc?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 16:36:00 GMT"
-        },
-        {
-          "headline": "[오늘장특징주]M7, 데이터도그, 앤스로픽 外",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMXBpeTA3NUZPbmMtdkdtTWIzQWg1YWVBT2hqcXNZTWtwa1RhaG9kR296cWMxYUxNekRjSmlVUU5FemVXdnZmeVdoRURDdnhnX1RpbTl4UXRZNV9NcWo2LV9xZkxSNVJ3N0toSU9hUk00MHFCTFlHMUxBVWZva1VOcA?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 22:47:31 GMT"
-        },
-        {
-          "headline": "\"2027년 S&P 500 전망, 9000 vs 7700 격차\"…서학개미·반도체주 갈림길",
-          "source": "글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb0ZXRGE5TC1pUVYyZTk5Vmh6WG1QYVoxZm5fS2stVFZtYnRLbjRKSDNxZjBqSllSN0t1Vmxzb1Q0UXdrVjAwdnp6UXFFZXFhOVl4bUJCYlREMkVlaHpkUDh3TTFlN0lpY2JNNmpJWUtWcDZGXzBMejZJZ3JldzN4dThn?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 22:31:13 GMT"
-        },
-        {
-          "headline": "뉴욕증시 2026년 마지막 날 나흘째 하락, S&P500 연간 6.14% 상승에 그쳐",
-          "source": "제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxMXRpeWhYR1RYN1BsYlJybzZhWFJDZDM1eUVBS1A1dEJFNzRRZThlazhzWlhPYjNUQTVuUndIYmxCc2hqRnJuSnVaN1JZSDNPMlVrNzhpMThIOXNNMmVaYWJkNUNTS2M?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 02:57:47 GMT"
-        },
-        {
-          "headline": "산타 없이 끝난 올해 뉴욕증시…나흘연속 하락(종합)",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzY3dYTkM3S1Uxd1JObmUzSXdHdTdQNGREcHpjTW00M3Q0RnFRQ2NETk5DVHhBakxQN0h1S1hlNGNILWFUbTI1bG9kVXdZQ1FuWGszOWxrRDVETUXSAWBBVV95cUxOd1R0SmlOYTdLT05lelM2Q2tMcjBNd2ItNi1wSUpPOWJiQmZoWUF6SWJUNFJfQk81Mno2b1NsbUxGY3hzRC16VUp1d1loRWhCNU9Pcy01X1VNTnN5TW9PbzU?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 22:29:47 GMT"
-        },
-        {
-          "headline": "AI 악재에 美 증시 사흘째 하락…S&P500 '데드크로스' 경고등 [월가 업&다운]",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91OGdqaUJISnlpZ1lBWWVrZklnQzhPV3AxNXl1WjB2aURLSzFEWFpIRkdDTnloWExrT2oxSkpZQ3BlRzg0aHhyTVMxSEV2S21rcldxVUtTZXN0dw?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 21:26:33 GMT"
-        }
-      ]
+      "items": [],
+      "error": "Error: HTTP 503 for https://news.google.com/rss/search?q=S%26P%20500&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
       "query": "KOSPI",
-      "items": [
-        {
-          "headline": "상승분 80% 반납 … 코스피의 한 해 [Visual]",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TQm1Oc3ZoeGFCTUVuQS1kVGh6WG1OZ01YcWEybHpjd2FERFByZnV4Ul9MZlpsalVVeVN6dVNPSHVJOTk5RzBkUGp0OUlBZDFxWmc?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 07:02:41 GMT"
-        },
-        {
-          "headline": "이란 공습에 이틀 새 18% 폭락했던 코스피…지난해 악몽 되풀이?",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qbEp4SmJsVGdnOHFzMFlvbXJ5MU9lZHQ4ejE3U3RtMm11WHZCOEN6V0VFY3o3S3RLNGRnRmV4NURFM3JvTm1wZS1rR3lVWGRJMVhmeDJObHZZSnZQ?oc=5",
-          "pubDate": "Sat, 02 Jan 2027 04:35:00 GMT"
-        },
-        {
-          "headline": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어”",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdW1XSWUwc3VyeHFLcXVNZWIyNlF6Vm83UUxFeEt2QzRDSEhMcEJUM05tV1FKWF9DWi11UWl0MG1fTGNDTFdkandpQVhDYnpqdzJDRGMzM0haV0o3cUxCa3FHekJobndfSjlFX19XWDhTVFN3QlA1QVkxVDY3TGlyY2xSZERRNWRkUXFZ?oc=5",
-          "pubDate": "Sat, 02 Jan 2027 00:40:00 GMT"
-        },
-        {
-          "headline": "4000피까지 떨어졌던 코스피… 조선일보·한겨레, 정부 비판",
-          "source": "미디어오늘",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HLU1fcWktaUFjUV9CSnI4ZXZQNGhCZy1iOHRVakRfcllWRV9yeDloMkkxUjBTeVh1djNUR3BGNHZ1VkhWUEU1VkNNYXJoVHg4LVp3OGUtMm9lNlhaczB2UUdXR1dScTZ5OEdCX2c5M1U?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 04:10:00 GMT"
-        },
-        {
-          "headline": "[주간증시전망] 코스피, 연초 반등 시험대…美 추가 긴축·반도체 변수 주목",
-          "source": "아주경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjdGdTUk0yMXM3bk1jY21xQ0JtVC1ybXFTNWJZLTF4QjluQzI4UlFYQjg5Yjd3UGNhdWpqLTRYdnBvSS02TkRwNncyTU9Ha3U2c3NpTjRzLUp4Zw?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 21:00:00 GMT"
-        },
-        {
-          "headline": "[2027 증시 전망] ① 극단으로 갈리는 전망치…\"9천피\" vs \"5천피 밑\"",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfLTBOTzJieUxIS2k4am9yS09FYmp3M0RxY1VfOEEyVTlZUFVLYnh6Rmw0Uks3YnVCRjlyY1Y1YkNNZUs4RDFfSTR1MFY5SGYxMnBMSzJCTGVfZFnSAWBBVV95cUxPWEphdTNnSGhLdEc3RDdoemFDR0dnaTVPblktN3ZIWXdSWDR5VU9ETVZJMXh0Y2pETDFDRms2SlhCRFUxb1hMeVlsYkZZSFZZRVVac1B0VlVCX3BOUFl2X3E?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 22:02:03 GMT"
-        },
-        {
-          "headline": "“믿을 건 역시 반도체?”…투자자 75% ‘코스피 강세’ 전망",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Rd0hZZDBuZlZFWURvVjNoUHJGQjhlUDlYQTBEMXBYZ1NvNFoxa2lFajNScE5lTmMxMTVOU2hzcmo1c3NFMDFPMVVYUjV3c21nLUs4cw?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 07:19:59 GMT"
-        },
-        {
-          "headline": "코스피 가온전선·코스닥 대한광통신…올해 상승률 1위",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS25yWkpXMXhjTWlYOUV0SHNRYll4WTdTVVVKNW1FdzEwYmRNME1oeDhNWjk4YUwzNUdwTFVkeHc4RmlqUjI1V1VEOXYxVVNmcDZjM0VtS2RROHNOVy00bm9JZWw4NXBWRHlPNzg3cXdTaE9jRjdVcTBZbTJCRWctTA?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 03:11:30 GMT"
-        }
-      ]
+      "items": [],
+      "error": "Error: HTTP 503 for https://news.google.com/rss/search?q=KOSPI&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
       "query": "KOSDAQ",
-      "items": [
-        {
-          "headline": "올해 한국 증시를 가를 변수는…반도체 쥐고 코스닥 보라[주末머니]",
-          "source": "아시아경제",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEMGQ1YmxuYmoyMzhNMTM3WW0xcHYzUEdsMDJ5R2FwcWVoUEwxN2prSE45akZDbVBmMXMxVWl5cVJFTGo5UUxqMG1qWTVPQmI5bkFpcDE2ODdEbWtsZ2dmRGN3?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 22:45:00 GMT"
-        },
-        {
-          "headline": "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더]",
-          "source": "디지털데일리",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NTDVNX2M2Qm9DdEhoRWJLVWQ0RWdiMFh4MmJnSHpMSnJvRXk2d2NKQy02Q3dqVW9NRWJYUkE4NGhMbnUzRFBzN2NlaE52cV81bVY5d09tRjhJXzhsbnp4NU9R?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 00:00:00 GMT"
-        },
-        {
-          "headline": "‘만년 저평가’ 코스닥 체질 개선…부실 털고 기업가치 제고 가속 페달",
-          "source": "매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpZ1Aza1dSV05FYlNmWkotdk5CUm8yM2RIdjJZNGNQRDladXlVeHNyZERad1RsUGR2TEtIUlh1dFFROHNieFBXMFJIenJPTEE2TjU2MmtrMXNqcEYwNU9UeG4wUko?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 01:00:00 GMT"
-        },
-        {
-          "headline": "코스피·코스닥 상장기업 정보보호 현황 확인 가능해요",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbEdZdlNpWU5nTkFoeG9IX21jYTFEdHlDVTBMR0dCRFU5QmpsdFNnMktnc0JadXphenF0MktjSVdoMjB1NkpuZzVrdGE5Y1A4bk5qZGZJeU1ISE9aMTl3b1ZJVUhhV2JkLUFJUmd1Qjh0SmZHYnZpZHBiVkFRb0EzWQ?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 01:00:12 GMT"
-        },
-        {
-          "headline": "코스피 1%대 하락 마감…코스닥 사흘 연속 강세",
-          "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NcTBkNTFnTEZPMGZLNm1HeTBrY081clVPOGIwTk94dS1abWE0dDlBbnNRa1hEWFR0NnROZEpYd2VkNUx6Q2FMMVhaaEdscnNlTWUzWGVCZ0tnQThwLXh4VUswR3pVb2s?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 07:59:00 GMT"
-        },
-        {
-          "headline": "“내 주식은 2부 리그?” 코스닥 승강제에 낙인 우려도",
-          "source": "이코노미스트",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiRnJ4dExiTi15QmpQaENqV2dERHpKQy1NOE1ZTnNpQ2VsNDdWUDUwQWUxcVVrem8tcW5MblFuUG4wTDVYT2ZQWm5BaDNGbFdDTndBbHRyR1o1ZWE3dHhSel9n?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 23:04:37 GMT"
-        },
-        {
-          "headline": "올해 코스닥 16% '뚝'…시가총액 59兆 급감",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RckRIS1g4djJLQTB6UV9yNzhBWXRIcjJ6MzlFWEhDTEF0N0JoZ25kWmNLczV2SGg0LTd6akhCa0l5NEYtVnRWQ2xQbUZIWjFZY3c5Ymx5S2lVTVl4SHFvZ9IBeEFVX3lxTE9XY3lZT0dFSFhNSmZhN1FmVkh3aVZRX01QZ01CNGcyNGZFSUVYQkRRRTdrZ0ktaWN1Tkh1WmppX1pYV3NRVlpHWWM2YjdRZno4cTIwaU8zaGpYQkRZRTROOVd5bWw5ZWtKdjNxQXhwSjJPZ2RQYlNXWg?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 07:58:36 GMT"
-        },
-        {
-          "headline": "코스피, 올해 G20 상승률 1위…코스닥은 뒷걸음질",
-          "source": "메트로신문",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPUU92eTFzX3drQ3NkX1dadDhXcGdUc1pfYS0yZ2FBTDhxMVM3VDAyMk91V01uNTNhSzBWcDZQelNTZExWcGx0MThCMThTU0RKcHEtTnZwakthc2U2M2dlMQ?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 07:39:52 GMT"
-        }
-      ]
+      "items": [],
+      "error": "Error: HTTP 503 for https://news.google.com/rss/search?q=KOSDAQ&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
       "query": "005930.KS",
-      "items": [
-        {
-          "headline": "Chipmakers Brace for Data Center Rules as Democrats Sweep U.S. Congress",
-          "source": "Seoul Economic Daily",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0dQQ0xJWVBhNTktYldueXlXM19VaUFYUy1TT25yWmFNcWpjTi1ITk0xT3ZhTElZUmxNaERITEtWcHBmLXpnYjR3SjBBSHlMdHQwTDFKWFRpd1MwUEYtdXlKV0hjLUdyNml3X2x5M0pSb0NHVHc2WEoyWlNnODctTHo5cjFPTWp1TkdNQzlkdEgtLVVxdFoxWDZ3LU15SjFQZUE?oc=5",
-          "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "headline": "[중국 D램 CXMT 해부] ④메모리 3강 체제, 본격적 도전장 내밀다",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnSkM2UXVOam5idEZCWXotZzczWHlZUzlyNXlwTDNacFUwRXJ3bzlrLXJ5aDBuMjhWWTFGQUlpWTdpNlFWNk1YVlhobklkME1jMWtuUlpSYlpKSEpR?oc=5",
-          "pubDate": "Wed, 15 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "headline": "비트코인도 제쳤다…삼성전자 글로벌 시총 순위 '12위' 기록",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00Sm44dkhDQ05helBIdjJLdndnV2Z6WWhleTlqczNaSFNTUTl1SHJmTkNsOFlETnlrOW1RaFVJaFZtaXc1c2hOb0xoSFZUYmxFV3EtZ1JQcFNxOXJUTHhmVtIBeEFVX3lxTE53M1ZWaWhPQ29tNHRtWFFvWWlOZF9NSkZJbndMLXNGc3kxMl9oRUNXLWgxZXZ0c1ZJUkI2YXZqOWJqTDVjcTMwYkZtNkxWX0dwUTNLdGZjMjNuRnFMMWswUnZGdlVsX2V2RjNzaHpFZHhNNVRES2ZPbQ?oc=5",
-          "pubDate": "Fri, 19 Jun 2026 07:00:00 GMT"
-        },
-        {
-          "headline": "Samsung, SK hynix to Be Top Winners of Jensen Huang's Korea Visit: Hana Securities",
-          "source": "Seoul Economic Daily",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVBTeUJ4VUxkT3pFVV9acXR5aDE1bXVtQUdkT1lHczFMdVhnYnVYcldPd0lrWk9GQTVuSjR3LUNXWFRpN3BDOFhXdVppaUcwVnZhSHFQWVBmWUNvbW84a3pnRF9KUENhR2l4V2tDaHhkeFd6MkpBUFVTa2gyU19BVlhlWFlVTi1tanFrZUU0T1RYVTVMYzktcXNGUV90U0E?oc=5",
-          "pubDate": "Mon, 01 Jun 2026 07:00:00 GMT"
-        },
-        {
-          "headline": "중국 창신메모리 차세대 DRAM 기술 발전 공개에 삼성·SK하이닉스 장중 4% 넘게 하락",
-          "source": "TradingKey",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR1JkREJJZFRYanlMX1ptU2VYTDFzSDFzckM3UF9uLU5rOUJZRlotaExHQXY5VkRWMlZsWHZQdU9nY1NWcnlwOVIzaE5Od2NyOWZwb1UxbXhYdlFvS0lnQ0JHYTJoUjV6YzRjZk9uVDcyUVFKQTBqV1FGWHI4NzZtRmFxT3NVTVAxUjZUTjFMbm1fX3hmX3BROEIxNnFQSGVyUm1hZGRZX2owa3dNcFhnODNudWhRZjdycVVieDhZQy1NQQ?oc=5",
-          "pubDate": "Sun, 11 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "headline": "삼성전자 4Q26E 실적 하향, 2027년 메모리 시장 전망",
-          "source": "머니터링",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdFYybDdFdlFpYTFQN21mY0Y0dVhFQk9xZHRjTURESENKQ3BUVTVoMkN1MTdmMTlNaWkzVjNXeUdRSm5IQTJRQmNpRmwxVmNyMS1ELWQ3YXF3LTV2amtCSmJmYklSNGU5ZU0xNi14MDRBdm1YWkpsTjlLU3N5VlZzSUxsVVY2Um1qOXBQZF9MSDQ?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "headline": "SK Hynix Sinks 34% From Its Peak Even as Its CEO Touts “Earnings Stability”",
-          "source": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQjhreG01ZUhmeHUzenhVOWNGWWdGU3FXZUlPTVZIRTJfejdLclpjaExZdWtfNWhqTEF5UTNkUjlYQmVVckVaN2VDcVNTWVo4THczMjhrUUx4c1E4aGpjVV9Fb0N4UFVKNVVYd0x1bnl3eVJvVVh6X3RhUWxTeUFjS0JONmV6MGZPSUZYT3NfbW9ydWZ6QlQzVGFGNVp3TGptNVBV?oc=5",
-          "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "headline": "[중국증시 주간 포인트] 美 금리결정과 3Q 경제지표, 中 10월 PMI 발표, 中 5중전회, 국내외 기술 빅테크 실적발표와 이벤트, 상하이 위성인터넷 산업 계획",
-          "source": "네이버 프리미엄콘텐츠",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XNi1DR3NwdzdNTXo3WGJLUU5yODZWZTU3OUtpek8za3RmaUpiT01mbHdkMFZORzE3c2FyWXhza1g5NHJUbzF0bDI4ZWRtOHpDQXlBWnZ4ZDY5YjV0U0Ryd2VRRm5weTBWbTV1bnptak1nd1c1YkVpVVhjNA?oc=5",
-          "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT"
-        }
-      ]
+      "items": [],
+      "error": "Error: HTTP 503 for https://news.google.com/rss/search?q=005930.KS&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
       "query": "AAPL",
-      "items": [
-        {
-          "headline": "[빅테크 예측] 애플(AAPL) 2027년 시총 1위 확률 53%, 하루 7%p 뛰었다",
-          "source": "코인리더스",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42amczZ2VUSWVfZTdkMVllMy1jVUFZYk93ZkhnMmNhWWhwNUlnYnRmc2NReF83LTBQNzdxLUMyZGtxU001Z0RQVXpn?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 23:05:01 GMT"
-        },
-        {
-          "headline": "AAPL은 지속적인 기술적 강세 속에서 횡보세를 이어갈까요?",
-          "source": "Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWGx1UW5Hc3huSUVhNXlfUjFqdGVXMFItZEtDTGMweUhTbU5faFBIenkyUmM3OTZOTTBZUkpkeXpkVWIyQ3E2cXQ5TG90VV9kVFlWMDQ2MTR3b0JzWFVKY3NBMnktcFNwTEl2eVhpSFl3ZGUtTU5MeWVmblhXUWlhT3RDaW9XWmgySHRjVFNfVkNvbmlz?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 16:54:51 GMT"
-        },
-        {
-          "headline": "현금 흐름만 놓고 보면 애플(AAPL) 주가는 이미 적정 가치를 반영한 것으로 보인다",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1lZY2h4M293c1k0UHJ0bEN6VGFtbVJyZkZnWGV2RXpqMHBiWXVjTWRrOXpwUXJHMWthNUpycWJOa1RYMkFRNmZmVFo2TFBIdlRBVmt6VlVxSFllSmZGQWpYcF8waFBrYmlYRC1LbmxsSEkzRE82NlBTRXpITkJhNk93Nll6dw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 00:20:56 GMT"
-        },
-        {
-          "headline": "애플(AAPL), 시총 5조 달러 육박하며 세계 1위 수성…AI 투자 경쟁 속 차별화",
-          "source": "제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wSFpOaTZjQTN6b3A4Q3RKYTBUZ3NueWRjYldqRFVSR29hT1FlaWNGODJvNzRfY0hjZnpaVVRRSDNlZDNuVXYteXNMYlMycUl3WkFFalBUckFxaDh4aVM2UmZJYkluQQ?oc=5",
-          "pubDate": "Sun, 13 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "headline": "애플(AAPL.O), '연락처 공유 기능' 특허 분쟁…美 스타트업에 2,300억원 소송 당해",
-          "source": "알파경제",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5Q19wVGxWb1dIU2FqOGdfTF9ycmZYOWU3OGFVbnp1cjZyM1RGWXdfenR6TkowcERsYzlMTlg3RnNVeEMycklXaXE3R0E3WTJ2dFRvS3lIOHNMOFl6QkJzdHhDSEh0cnZQNXBicmFn?oc=5",
-          "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "headline": "애플(AAPL) 주가 전망 2026: 기본 시나리오 $315, 강세 $400, 약세 $215",
-          "source": "FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qVTV3LVhhSS1lWWNmNTJxYzRQQ1dXZVpIbUUwNkFzVmRmNlFfOTU3OER2SlIweHpCQ1Uya081TFNaUGh1bDNjSXJTckVJUU5iU1RVZHoxcF9aRU1idWtDemNXOVZoWDJU?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "headline": "공정위, 애플(AAPL) '아이폰 16 AI 기능' 부당광고 혐의 심의 착수",
-          "source": "인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yZEIzbzNrSVBYRHJRbnhUMkdTSkdpY2VQa1dVTFFIUzkyRUxVZlFhZmJ3VmVNNDBsN3lxSFBQY2NCcFF3M0JxM0c5YmZ3QUF5eDlkZEtuNnBnLV9DMmJjNW90UUo5MEEyQ3lfY2tVUjdsYUhaVVE?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "headline": "애플(AAPL.N) 4분기 실적..관세 환급 제외 실질 총마진 방어 관건 By 알파경제 alphabiz",
-          "source": "Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BT3NBNHVodjR1bjJYaW4zXy1GN3M1S2duTVhIWjBtbWpES3k0MWNFdTVNM2tuTzJrQUlvanNCblBqWE1hNE1aTjc0SERQNHFrblVadHlZcUh2ZlNVdURzY2VZRzA3YXQ0THRjR2xpakY?oc=5",
-          "pubDate": "Tue, 27 Oct 2026 07:00:00 GMT"
-        }
-      ]
+      "items": [],
+      "error": "Error: HTTP 503 for https://news.google.com/rss/search?q=AAPL&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
       "query": "GOOGL",
-      "items": [
-        {
-          "headline": "구글(GOOGL.O), '제미나이' 최신 코드 해킹 당해...\"중대한 보안 사고\"",
-          "source": "알파경제",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42T3NyX0ZhVVJjdWxCcU5ISzdWU1NOcmRuS2txUUNoUHRyOGxnbjFQNGR2VHNFcGRCdWN3LVhwdnczZHVld2hCRGtRRU50UHFZS1BKTFE1RUxWbGptWXpOLUUwcHMxOGdla1BxaWdB?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 23:25:44 GMT"
-        },
-        {
-          "headline": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCb2Y3ZkNqOHNxWG82RnNRR2JsWWJ5T3lZMW90WXREeUlja1NWRGIwaWd2Ymh1emU3TkNTWEstbVlTNU5GT2N5S2lpTEo5c0wzQmRXYzFUSUhEQVJOOVZhd2tnaHpwYjJkZndWSWptMzE?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 19:08:00 GMT"
-        },
-        {
-          "headline": "구글 주식 GOOGL Vs GOOG 차이점｜알파벳 A주 C주, 뭘 사야 할까? Emergenza",
-          "source": "Fathom Journal",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IME9CbzdwWFNLcWRoZDRsbW44U0tPZ2hlRXUwUG1seENUVUVJRklDOUh3Wld4VGx6Ymo3TlFfQ3VlLV84S21OeTh0cHpKLTZsLVdOQWZ2aUZnckpE?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 02:03:38 GMT"
-        },
-        {
-          "headline": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyZFNZU19rMDB4MU1nUzFMaW5aMzRjUEhGOE9IRU1ub3V1Q2NIQ3E3ak52OWRTdHJVczJGVmY0aUx2WUc3U3hudTJzZ2UxQQ?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 21:58:14 GMT"
-        },
-        {
-          "headline": "알파벳(GOOGL: NASDAQ) 애널리스트 평가 및 예측",
-          "source": "Google Finance",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HNkw3dkMwYkZ6a3RyeWI3b21mUk1xLUtSUFI0REpKYjFlQzhXVHpZZFhOQlNGaF9XcEYwbEFsR3ZubEVVU3BjNHZIMEluWHE1VGwteDdXZlBGUmpkaGt2NGVfWHFuYUVTSi1DVzJFaFhBdw?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 09:48:25 GMT"
-        },
-        {
-          "headline": "Alphabet Class A Tokenized Stock (Robinhood) Polish Zloty 가격 (GOOGL/PLN): 실시간 차트 및 시가총액",
-          "source": "CryptoRank",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS1Zla3RwQ1c4UlRmTG1rX1Z5cWttRFJGOE00dVJVUlFrNkNaWVdzNkdWMzFGQlRGajB3VlljSm84UVZSM0Z5TEdyOGZvUFhzY0plaXVISkw2X3FmbDFYZ196Qlk2Z1NSUzJ4dy1vV0U4UWVKYnlHYkstZ25iclI3MXJhNA?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 11:30:08 GMT"
-        },
-        {
-          "headline": "[미국 특징주] 구글 랩스, '제2의 챗GPT' 찾기 속도전",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZTFxUGpJY244Q3NWNm9aMEprUlFkd2ZneVhIQndKLUk1aWh2NUpkX3ZqMUp2UkV0cVktNFRGNlpoN0tzRlYzeC0zeWNVc3RCWFV2RUNhUXNBWGEx?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 05:04:00 GMT"
-        },
-        {
-          "headline": "[美특징주]구글 AI 모델 코드 탈취 보도에 알파벳 1%대 하락…보안 우려 부각",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcEZuSWJJUENLUkhGWlBMY0ZMcEYySFhnQUNndVdXMFJ1Q0FCTno3bDNVT1JGczVNOFlMSDJTRlhNRHBsNTZzQ0N6RVRacXlJajhzaUg1aG1oc2NWY2owM0xUaHZRTlNoV3doMVFfeUhIUzZ6RnRienQ3N0o0QzVtaw?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 21:12:23 GMT"
-        }
-      ]
+      "items": [],
+      "error": "Error: HTTP 503 for https://news.google.com/rss/search?q=GOOGL&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
       "query": "MSFT",
-      "items": [
-        {
-          "headline": "Microsoft Tokenized Stock (Backpack Securities) United States Dollar 가격 (MSFT/USD): 실시간 차트 및 시가총액",
-          "source": "CryptoRank",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVHRxTF94Mk9NVmdXdWV1c25EWDNwa2lqbWpUVVhOWVNYdDVMZWdCQzNWaHJPZkJaOUNNSDI5b2gxYjd6bE12NEM0TlhYRlFsRHFXZ0t4RF96NktzUlI1OHlWODBqb2xON0tkRDRzR1FzZmpMSkNMVE5uRF95SFF2WEZmMjQ5ZVk?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 19:58:17 GMT"
-        },
-        {
-          "headline": "마이크로소프트(MSFT) 주가는 52% 급등했음에도 여전히 매수 기회로 보인다",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSXg1Zi00QjRGdWlULS1ySWdFemRUbUtPT19JR1BEb2xDa0FoVnFVTEk5bjl6NVMzdnZ1cW00U2ZaTDF4VGJDTC1LbVA0Uk1fMUowQUo5WFhEZnRiQW5CTzVtLTVmOENDX1NDTHVOQzRzWi1pNko3bnRNZ1pEejhZM01JZlR4eG9xX1luNHFMUmLSAZYBQVVfeXFMTjZBT3pGTEM2SGNtZnFleVhrdUN2TFRCSFlGdVdwOGx2MVBRVnV3RUpNdk1xelFOd3lMVEZsWHZ5RTMtUHpEdG5lQ2hVVE56Yk96c05zV1R1MjVqMnAzX1NESmdWX0l3Vno0Vm5zTW52dzhjbmFMWGd5bVNiRUxnNWlMQmUzZWxaRzhBODF5MXVweUxxSWRn?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 15:08:34 GMT"
-        },
-        {
-          "headline": "Microsoft Tokenized Stock (Backpack Securities) Euro 가격 (MSFT/EUR): 실시간 차트 및 시가총액",
-          "source": "CryptoRank",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYk1LQ25vRThsckZZRHhrNEdfVlFMWDc0NUdxcEk1dURsSl9ZTXJ2Tk1sWDJ0cXJUZk54bHRtWTRicHlRLW4tbkhLeGRiZHIySEpZRWVHVW56bEgyeGxtcWszeTh5UVJCaWtqZ3lmWHFjcEwySTB5RlFqWHZZUUl6cjRwWVVSMFU?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 12:50:44 GMT"
-        },
-        {
-          "headline": "MSFT/KRW: South Korean Won 기준 Microsoft (Securitize Tokenized Stock) 가격",
-          "source": "Coingecko",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnNZYTM2TkdFNlpFU3FhVWdRU3VVdWtkcDlrRjVUaW1TeTYzVkFxUENQRUtwM05YTkZ1VGFPbVZiai1SSVdYcllsNnJzOGt6b0FYM1ZFM3dYS19DZy1YNUlhT3ZrX19jWFZSTFFoNVkweDgtZW1pS0ZmLW9FUUZyamNqN0xzcVVHX2hfQ21ZeDFRdw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 01:25:24 GMT"
-        },
-        {
-          "headline": "마이크로소프트(MSFT) 주가 전망 — 목표주가 440 ~ 870달러, 왜 이렇게 갈리는가",
-          "source": "Mitrade",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS3UxeWJtazhHZUhrRElhYkhmeVZ3a0Y4eDhob1FKdjM5bDB1dHFkaWRvX2pRWUtCVW14eUVqblBDUHhpVXNnYW91cjhvaURydFhXLTVHRkFWb0tQOXFLcVo3cmhQVnBuMkw2Wk9pa2hLMDJUTDBOVWpJSXlUMDU0MmFiNU1PcGtwZXc?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "headline": "마이크로소프트(MSFT) 주가 전망: 2026년, 2027년, 2030년",
-          "source": "FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhbFNwNENQM1pBQ2NIeXRZNGZVdnR3ZnRtMkFaZTN5clFBd0pPSG1LYUtsckRLWkJGblJSZ0QxV01kUzFQc2tQVkJLQk5oMm5VelRoZndxaHJ5VF9heEF2NnlmbWZVN2ZlTWhPSWc4czZ2dw?oc=5",
-          "pubDate": "Wed, 23 Dec 2026 10:30:49 GMT"
-        },
-        {
-          "headline": "미국증시 다우지수 '상승'..보잉·알파벳·아마존·애플·MSFT '활짝'",
-          "source": "초이스경제",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHc3E5TmlNdkxoRzBOVUY0V2k4MHZwT0szaUN1YmZYWndpYktybGw3cjZCTXBnNE5rMXBzaFVfa012VmVQdlNNV1RvZUFWTW5GMTFUY0NtWWpxTWJmekZ2ZE9hdDl6emtTcGlMX05pYnHSAXNBVV95cUxPMDR6eVZkblNwQjhsS1ZicUxWY1BLREJuejNhWDdWWnAyeTVpaEc2TDFhUU41UzZmc2Q3RnhnWHFienMtQ1JJdkVRMjZJcjNBeDFSWi1jQkNTcEM5OWQyVHZoSk1BUVFFTVdIUWlLQ2RwSHJv?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 23:29:43 GMT"
-        },
-        {
-          "headline": "홈(Home), 코드(Code), 오토파일럿(Autopilot)으로 새로워진 코파일럿 공개",
-          "source": "Microsoft Source",
-          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQR3QtbURmU2VxRzEzOEsybVlBNGlJa3p4dmM4LTVlUHBFMHNTVzlDTDlrM1RSdDN1UkstS2VCLXRBLUg3anZBQ2IwNW5LX2hjU2JrVmxyMjNfN0lqQW1JYWpiXzhoRjVKSmR2Wndvc0t2Q0lQc3YtQzJWc2pOdWFxc1IxRzhZYXlFQ1hkQ1R5eWpFdlYxZ2RjY0d1S0pTS2p3QjltaWlSTXJhaURsQ0N6X0RGXzNBNlZKa0lLNk1wRjFYVl9tSndjN1J4M0pQdWF3NDBKdUZ2TFZQLVV6a2RDanJsZEZpeWZFcUF0NWUzV2ZZaWw4blJHVGxlWE9tQjBHd25yYk9pWWF1T0c0aHRsckJPS01NUl9rRzhfWTdJOThvZG9ZSTduVGswU1NjTjhlaG91ak05Vm9MNnNmYzFXSE9INzlzNXZoRjBoVWFGb2cyZnJ2LUl6V1czM01NRlctTlE?oc=5",
-          "pubDate": "Fri, 25 Sep 2026 07:00:00 GMT"
-        }
-      ]
+      "items": [],
+      "error": "Error: HTTP 503 for https://news.google.com/rss/search?q=MSFT&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
       "query": "NVDA",
-      "items": [
-        {
-          "headline": "GraniteShares 2x Long NVDA ETF Tokenized bStocks South Korean Won 가격 (NVDLB/KRW): 실시간 차트 및 시가총액",
-          "source": "CryptoRank",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV01NcFRHLTB5aDdjbFNZYi1GVmNaZnNNcUpNUlBBNHZWMVl3SGppMXZWZDJxNzZEYUlmZHhVLXoxYmZPZVNYWFF4TkxtTHo4RFk1SnJmM2M3QVkwMzVLUzdEbElUOHJDcl9qZDdaQV9vQ0ZvbVpCcERzd01mMDBVS3Z5cGVVOGpvak9Z?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 12:34:05 GMT"
-        },
-        {
-          "headline": "월가 큰손, 엔비디아(NVDA) 손 뗀다...\"메모리 수요는 꾸준할 것\"",
-          "source": "코인리더스",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JUlJ0Rkh2dXlUNEltX1FzRnhlVTE3OVhScHNqTXBvT0k1R1FTQkpxT1pQZ25NNW5WZTlDVWZZRkc3OFB0bHI5Q3Zn?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 11:00:00 GMT"
-        },
-        {
-          "headline": "일론 머스크, 엔비디아 부인…NVDA 주가에 10.48억 달러 변수",
-          "source": "BeInCrypto",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HV1AxYmI0b1lFZHQ0dkhGUHptWDdIUzc0WHl5M1dxeWx3Ql8zZk1FUndmbDcxOFZsTE1tYnNiUGJUUndKY0RUQ1YzVUNOSzREU29XTXRwYXFKR1VFVUVLUkRSRTRIbEpNQWVTaG4ta2hTNEE?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 12:23:04 GMT"
-        },
-        {
-          "headline": "[2026.05.25 오전 분석] 엔비디아(NVDA) $1,089/1,502,985원 +6% | 토스증권#1위 | RSI·피보나치·세력분석 | 장안동기술사 Nicolas Raskin",
-          "source": "Fathom Journal",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iQ2dKUWxQdXkzVklXMkpiMzNKR1RTeV9sVHR5TmlIc01XNU1mZlVXb1oweU1IZWF2enloMlUzWTNsRXRsNzFhUkFnZWhEa002UjhFSzRpb014THdU?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 10:38:45 GMT"
-        },
-        {
-          "headline": "엔비디아(NVDA) 12월 2주차 리포트",
-          "source": "데일리바이트",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlUEhrVjg4ekVpYzJkSmFfVmpjalBvWWw4SmFKT1pwaXhUV05mcXFUUS0yMG5lbzNnM3JndGFTWXBCelE4ZENqR2JFVzFqRzV3eUZTVWlKMnJZY19rSW1udkFvT2ctRXhTalVZSE5acG5Va0R0V1R6d3lVejM?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "headline": "엔비디아($NVDA), 대형 주소 368만4000달러 매수 재개",
-          "source": "토큰포스트",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yMVhxYVJEZ0JyeVhzemVzTjA3OUZJNVNPbXFtQTZSRU1ycnJnMGwzVElRM09iU2NzTUJyN0hVZU5qSy1sRTRaX3NFejd6YjBkaHF1bnBXNW1iOFpnRTZLd9IBZkFVX3lxTE5XbGxWNXNxT25ob251bDhiSW9wR2U4eVE5bUpUUjREMjhYLUNEVEpWSnRaanZsZFBNai1kUTdUZ3JWWW1qdVZPdmFOYVdoaUhwd1V3Y1NQWWdnZ08zRTZPTDZoS2Fhdw?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 11:55:00 GMT"
-        },
-        {
-          "headline": "젠슨 황도 못 막을 탈엔비디아…구글이 노리는 ‘CUDA 해자’ [NVDA 리스크②]｜Global Money Club",
-          "source": "중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YRzFTdW5JdDVjWW1hZlZwUnFINEpQZ2RuV3BlVjJKQy12SzE4MmFpTGw4UndteXQ0TTNwWDJwaVIyazlOM0ZTNkZfa3U0cVZlWnI5STJXNnhXVVE?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "headline": "장중 매수세가 우세한 가운데 NVDA 하락, 변동성은 제한적",
-          "source": "Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZTBYS1dLTVNSZ0Fwd3JJMGxlZVpTT1FibzVuTW1KbDV5Qm00enpmYVJRTHFGVnFfaG5FZHAzb3p2bGRLMjdETHZxbkMza3JWRUxYSTRWY0hqbElsQkhudmpZTThld0JHd1NuWU53ZTRWaWZMdFNTTUtSb0N5a3VoSUtsNW4tTVdXQU5LVlRqNGtFRG5mYTdJ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 14:55:58 GMT"
-        }
-      ]
+      "items": [],
+      "error": "Error: HTTP 503 for https://news.google.com/rss/search?q=NVDA&hl=ko&gl=KR&ceid=KR:ko"
     },
     {
       "query": "TSLA",
-      "items": [
-        {
-          "headline": "테슬라(TSLA) 실적 발표일·배당 캘린더",
-          "source": "CoinGlass",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZTncxS1Y4a1hfNW95amV6QXdGcGhZZS1uZ1RRZjN0RjV3dEdXcVpFTmRNUkVGSGJDOFJ5ZEYtZHpIMW5Fa2NiVGcxZFg2VEh4ZVJJbS1QdVc4Z3VqRUE?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 21:00:00 GMT"
-        },
-        {
-          "headline": "로봇에 힘 쏟던 머스크, 본업도 살아나나…테슬라 판매량 3년 만에 반등 전망",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GRm5LckxHV2wtZk1UNmNLRm96ckpWV0pRa2FBYzk1VHFaRjJZY3psYkl4bFRNbENZZ0JzZTJLY0NKOGNjSmpyT05uYU1MVGt6Z25sLWNqYjRPQQ?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 22:00:05 GMT"
-        },
-        {
-          "headline": "[서학개미 레이더] 테슬라 주가 갈림길…인도량 48만 대에 신기록 걸렸다",
-          "source": "코인리더스",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VM3RyZkpJYTVWaVlBRE9sYS1ESktBVTBZS0FfVjNFZ3FIRjlfRDRpWVJFSWh6V0dyOEpqNkE1aVFaZEEwR0xWVk9R?oc=5",
-          "pubDate": "Sat, 02 Jan 2027 00:47:29 GMT"
-        },
-        {
-          "headline": "도어 핸들 조사 결과가 테슬라 주식(TSLA) 투자 전망을 바꿀 수도 있다",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMmtSb3AxejlONThnQ3lTdEZ5Ull1ODlNUG5kMm5idllOclpVM1VJTnFieVlIMVhOWEtua0hjdzdWTm5FbnhDZjVITDlWWUR2OWZIQXVyWTEtVk16R0d1dnBrZ0dMXzZwMGFBT3VHS2lPRVZNSVRqSTZXa25GcE1BVGUtV0wya3NjT3hHTDZxUdIBlAFBVV95cUxNalZlLVNsQldkMm1ETUozS3VqZG1KSlNiUkoyTHp3SkswaDEzeUFyVmRqeGw3VmV5dTFabWFoNXZSODVEVloxSjdHdGRQbC1SRXdMczNEcEFlRVNuZGdhOEFnYUlHN0R6S3FFMGFObnlCNEZHSlROOVQzLUpoRGhuVGhVbUVWNm9CQUlpTkpHU3RVTjVv?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 12:09:37 GMT"
-        },
-        {
-          "headline": "테슬라(TSLA.O), 휴머노이드 양산 승부수…독일 자동화 기업 연이은 인수",
-          "source": "알파경제",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xdl82Mk5qMmY1STdNZ3ozckNtMmpMRGNrdU9EVUlVYjdSb2JrdGdrRzVqYzBtU1Rqa0toRUJmdFhYcE8ySFNxZW4zLUhsckRUN21LR0wxT0UzTzJCZDBFSWNOTjJiTTdZSzhuUnd3?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 21:52:44 GMT"
-        },
-        {
-          "headline": "테슬라 주가, 매출 증가에도 2022년 이후 최악…이유?",
-          "source": "BeInCrypto",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RSTlfYmN2blZzZHV5blVVSkZGQjlDV1J0eE1rNmFkcDBvaWhBODhyRi13elNzLUhlb0J6cDVoRDhSenFYOXZxMFlXVGRYbDBxTHRXUFY2TjhpN19mdE9zaDdnWFAxejFlbmZxYmw1c0ZiZlk?oc=5",
-          "pubDate": "Fri, 01 Jan 2027 16:03:26 GMT"
-        },
-        {
-          "headline": "美당국, 테슬라 문손잡이 조사 5개 모델 전체로 확대",
-          "source": "KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PV2JkREZydFJqdFBPb1ZtbmQ3aS1QbGxiSmFFOXZHbUowbnZ4bGloMHNzNlc0OFpHajltQWhZSDlEMlJ1V3FiQWRfU0t0SGVnWnBaQ2NMdTE5X0lCTl82cUpYYmxDV29ueXZwdWdINmMxZw?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 23:59:15 GMT"
-        },
-        {
-          "headline": "“로봇이 축구하다 알까기, 안에 사람있나?”…또 진화한 테슬라 휴머노이드 [영상]",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMNUo1RmNLd0FMZEtiYWZtcXgwS3cxYWtsMndaY0dOZEI3bXlFZHFnb2owMVZRQU9HWWttYjNZVzVJX2tsZXh0VF82MGZaUQ?oc=5",
-          "pubDate": "Thu, 31 Dec 2026 22:11:58 GMT"
-        }
-      ]
+      "items": [],
+      "error": "Error: HTTP 503 for https://news.google.com/rss/search?q=TSLA&hl=ko&gl=KR&ceid=KR:ko"
     }
   ]
 }
